@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T11:36:28.492Z",
+  "fetchedAt": "2026-12-05T04:34:34.251Z",
   "failedSources": [],
   "questions": [
     {
@@ -8,9 +8,9 @@
       "title": "Will the U.S. invade Iran before 2027?",
       "category": "",
       "url": "https://polymarket.com/event/will-the-us-invade-iran-before-2027",
-      "probability": 3,
+      "probability": 4,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 82533853.15989202
+      "volume": 82714695.18176402
     },
     {
       "source": "polymarket",
@@ -20,7 +20,7 @@
       "url": "https://polymarket.com/event/will-china-invade-taiwan-before-2027",
       "probability": 1,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 48144184.78748601
+      "volume": 48195416.23075601
     },
     {
       "source": "polymarket",
@@ -30,7 +30,17 @@
       "url": "https://polymarket.com/event/will-the-iranian-regime-fall-by-the-end-of-2026",
       "probability": 2,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 31504514.980983
+      "volume": 31572282.963804
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x6bd56627aa21311850825edb27e53434a0e17a4f782be0086bc07f71eee00d0d",
+      "title": "Putin out as President of Russia by December 31, 2026?",
+      "category": "",
+      "url": "https://polymarket.com/event/putin-out-before-2027-346",
+      "probability": 1,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 29385088.700977996
     },
     {
       "source": "polymarket",
@@ -38,9 +48,19 @@
       "title": "Will there be no change in Fed interest rates after the December 2026 meeting?",
       "category": "",
       "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
-      "probability": 1,
+      "probability": 2,
       "closesAt": "2026-12-09T23:59:00.000Z",
-      "volume": 24398960.048988003
+      "volume": 27489648.493039
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+      "title": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+      "category": "",
+      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
+      "probability": 97,
+      "closesAt": "2026-12-09T23:59:00.000Z",
+      "volume": 22174530.97711
     },
     {
       "source": "polymarket",
@@ -50,27 +70,7 @@
       "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808634",
       "probability": 1,
       "closesAt": "2026-12-09T23:59:00.000Z",
-      "volume": 20151332.731564
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
-      "title": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
-      "probability": 94,
-      "closesAt": "2026-12-09T23:59:00.000Z",
-      "volume": 19876078.17741
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7",
-      "title": "Xi Jinping out before 2027?",
-      "category": "",
-      "url": "https://polymarket.com/event/xi-jinping-out-before-2027",
-      "probability": 1,
-      "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 17982361.204504002
+      "volume": 21660754.279564
     },
     {
       "source": "polymarket",
@@ -78,9 +78,9 @@
       "title": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
       "category": "",
       "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637",
-      "probability": 5,
+      "probability": 1,
       "closesAt": "2026-12-09T23:59:00.000Z",
-      "volume": 17966353.856094003
+      "volume": 19770716.517034
     },
     {
       "source": "polymarket",
@@ -90,27 +90,7 @@
       "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
       "probability": 1,
       "closesAt": "2026-12-09T23:59:00.000Z",
-      "volume": 13884122.59941
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x024b68f77bfc019341ee3db8f57c103334e4b9430bba4746d8c94aafd8b36fee",
-      "title": "Will Bitcoin dip to $45,000 by December 31, 2026?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573",
-      "probability": 45,
-      "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 13021934.475147
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0xce3c54c3e773e8b3bf73e4c12af93205b21195d03b9c386e22f274b9acfc2c56",
-      "title": "Will Bitcoin dip to $50,000 by December 31, 2026?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-50000-by-december-31-2026-454-325-222-878-949-487-451-853-523-111",
-      "probability": 87,
-      "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 10800424.263685998
+      "volume": 14455420.15941
     },
     {
       "source": "polymarket",
@@ -120,7 +100,17 @@
       "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
       "probability": 4,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 7207991.376402
+      "volume": 7551458.150946999
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0xa885bfe10688056a9d0f4e9a1523bfa18f66fda065f0400d714ba54776083713",
+      "title": "Will Bitcoin dip to $15,000 by December 31, 2026?",
+      "category": "",
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-15000-by-december-31-2026-416-954-417-853-885-363-335-458-585-275-615-269-479-379-516-218-918-374-598-429-212",
+      "probability": 5,
+      "closesAt": "2027-01-01T05:00:00.000Z",
+      "volume": 5353178.014796999
     },
     {
       "source": "polymarket",
@@ -128,9 +118,9 @@
       "title": "Will Bitcoin dip to $35,000 by December 31, 2026?",
       "category": "",
       "url": "https://polymarket.com/event/will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
-      "probability": 13,
+      "probability": 33,
       "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 4703708.076819
+      "volume": 5109624.485007001
     },
     {
       "source": "polymarket",
@@ -138,9 +128,9 @@
       "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
       "category": "",
       "url": "https://polymarket.com/event/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
-      "probability": 24,
+      "probability": 62,
       "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 4543722.416022
+      "volume": 4876983.540872
     },
     {
       "source": "polymarket",
@@ -148,19 +138,9 @@
       "title": "Will Bitcoin reach $90,000 by December 31, 2026?",
       "category": "",
       "url": "https://polymarket.com/event/will-bitcoin-reach-90000-by-december-31-2026-113-862-581-343",
-      "probability": 2,
+      "probability": 1,
       "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 4353057.561184
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x0fcfcfc35d71424c0693c717d2e3bc9b8992910835d124d80cd2f01498f1d3dc",
-      "title": "Pete Hegseth out as Secretary of Defense by December 31?",
-      "category": "",
-      "url": "https://polymarket.com/event/pete-hegseth-out-as-secretary-of-defense-by-december-31",
-      "probability": 12,
-      "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 3681192.1367219994
+      "volume": 4534395.081908999
     },
     {
       "source": "polymarket",
@@ -170,17 +150,7 @@
       "url": "https://polymarket.com/event/another-fed-rate-hike-in-2026",
       "probability": 98,
       "closesAt": "2026-12-10T04:59:00.000Z",
-      "volume": 3057050.5521779996
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0xa01d48a973e40770719dab42faf1aeae5da4376d9eca46e77265c7551d1be0f7",
-      "title": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-delcy-rodrguez-be-the-leader-of-venezuela-end-of-2026",
-      "probability": 7,
-      "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 3009134.457212
+      "volume": 3485826.0236510006
     },
     {
       "source": "polymarket",
@@ -188,19 +158,19 @@
       "title": "Will Avengers: Doomsday be the top grossing movie of 2026?",
       "category": "",
       "url": "https://polymarket.com/event/will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
-      "probability": 23,
+      "probability": 22,
       "closesAt": "2027-01-08T04:59:00.000Z",
-      "volume": 2674720.99486
+      "volume": 2731858.689532
     },
     {
       "source": "polymarket",
-      "sourceId": "0xe326d1abf5fb59b82ecfdff3348e75f90561eace327ba1bdc8d38d045ddbe775",
-      "title": "Will Bitcoin dip to $25,000 by December 31, 2026?",
+      "sourceId": "0x684e5b72d4e407695397a79ed75ef37273c2655ca2548791a4153233d3744696",
+      "title": "Will NVIDIA be the largest company in the world by market cap on December 31?",
       "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-25000-by-december-31-2026-948-243-253-666-115-787-981-282-573-719-186-417-762-754-486-851-278-145-417-178-244",
-      "probability": 4,
-      "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 1919173.805382
+      "url": "https://polymarket.com/event/will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-december-31-244",
+      "probability": 3,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 2598474.809131
     },
     {
       "source": "polymarket",
@@ -208,9 +178,29 @@
       "title": "Jensen Huang announced resignation or removal again by December 31, 2026?",
       "category": "",
       "url": "https://polymarket.com/event/jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-      "probability": 11,
+      "probability": 19,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 1897931.4546589998
+      "volume": 2191010.363151
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0xe326d1abf5fb59b82ecfdff3348e75f90561eace327ba1bdc8d38d045ddbe775",
+      "title": "Will Bitcoin dip to $25,000 by December 31, 2026?",
+      "category": "",
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-25000-by-december-31-2026-948-243-253-666-115-787-981-282-573-719-186-417-762-754-486-851-278-145-417-178-244",
+      "probability": 13,
+      "closesAt": "2027-01-01T05:00:00.000Z",
+      "volume": 2105914.30455
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0xacec7e5b90ccb1ac4c950e3aff18156d6ce1bb7b0c87c001a281279412dca784",
+      "title": "Will Bitcoin reach $95,000 by December 31, 2026?",
+      "category": "",
+      "url": "https://polymarket.com/event/will-bitcoin-reach-95000-by-december-31-2026-from-june-8",
+      "probability": 1,
+      "closesAt": "2027-01-01T05:00:00.000Z",
+      "volume": 1792733.65557
     },
     {
       "source": "polymarket",
@@ -220,7 +210,7 @@
       "url": "https://polymarket.com/event/will-edmundo-gonzlez-be-the-leader-of-venezuela-end-of-2026",
       "probability": 1,
       "closesAt": "2026-12-31T00:00:00.000Z",
-      "volume": 1713097.160021
+      "volume": 1719063.6530209999
     },
     {
       "source": "polymarket",
@@ -228,29 +218,59 @@
       "title": "Will Bitcoin dip to $30,000 by December 31, 2026?",
       "category": "",
       "url": "https://polymarket.com/event/will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237",
+      "probability": 18,
+      "closesAt": "2027-01-01T05:00:00.000Z",
+      "volume": 1669879.8859079997
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x766996108017c3b6452c23db79ab1c714d8d9d9da846a4c316f5e047754a229d",
+      "title": "Will Ethereum dip to $1,250 by December 31, 2026?",
+      "category": "",
+      "url": "https://polymarket.com/event/will-ethereum-dip-to-1250-by-december-31-2026-from-june-8",
+      "probability": 68,
+      "closesAt": "2027-01-01T05:00:00.000Z",
+      "volume": 1429573.2057349999
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0xd8a5843555ba95455a28d895660c07c59b615184bf4ae64893992f3504797d29",
+      "title": "Will Bitcoin dip to $10,000 by December 31, 2026?",
+      "category": "",
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-10000-by-december-31-2026-888-644-567-258-946-853-325-494-356-991",
+      "probability": 3,
+      "closesAt": "2027-01-01T05:00:00.000Z",
+      "volume": 1170599.735935
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0xe681a6326237f3b17ce8622728b6cd104281dfe4d2b38f4520fd7f1734cf3469",
+      "title": "Will Bitcoin dip to $5,000 by December 31, 2026?",
+      "category": "",
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-5000-by-december-31-2026-jy3n-991-141-345-117-196-482-674-487-176-555",
+      "probability": 2,
+      "closesAt": "2027-01-01T05:00:00.000Z",
+      "volume": 1042711.1742240002
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x23fb92bb72604ff35bfe591b5506de47f1bf6632ed55c388baa4843118bf69fc",
+      "title": "Will Bitcoin dip to $20,000 by December 31, 2026?",
+      "category": "",
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-20000-by-december-31-2026-121-885-178-397-354-236-731-159-857",
       "probability": 8,
       "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 1472818.3340339998
+      "volume": 960056.6815549999
     },
     {
       "source": "polymarket",
-      "sourceId": "0xcb2e074d28ebe46a5320b49e0f61f4983e5d95b29cd89a9279d61f0591c1d90d",
-      "title": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
+      "sourceId": "0x575d41dd1659790a3d92bcd3c078d5d6a9f0f5d16c9a828e600cc85d1d08ea37",
+      "title": "Russia military action against an EU country by December 31, 2026?",
       "category": "",
-      "url": "https://polymarket.com/event/h200-average-rental-price-in-december-2026-above-6pt25",
-      "probability": 66,
+      "url": "https://polymarket.com/event/russia-military-action-against-eu-country-by-december-31-2026",
+      "probability": 37,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 466581.652304
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0xe992414a41f83529a51bab7cc7c176858cb33440775671ad6e522f6c5d9ce9a6",
-      "title": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
-      "category": "",
-      "url": "https://polymarket.com/event/h100-average-rental-price-in-december-2026-above-2pt90",
-      "probability": 63,
-      "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 390407.06821399997
+      "volume": 837189.0779009999
     },
     {
       "source": "polymarket",
@@ -258,99 +278,19 @@
       "title": "Will Jensen Huang be arrested by December 31, 2026?",
       "category": "",
       "url": "https://polymarket.com/event/will-jensen-huang-be-arrested-by-december-31-2026",
-      "probability": 11,
+      "probability": 6,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 360061.18214499997
+      "volume": 387355.812974
     },
     {
       "source": "polymarket",
-      "sourceId": "0xf539c49f03d24f089e1b65fecea7571433790d0954ca4add6045ae0c5f3812e1",
-      "title": "Will Bitcoin dip to $50,000 November 30-December 6?",
+      "sourceId": "0xe986ebeb0ef062418701c7b2d830005ceb6fd2a6af4c6267a65eb7e5bc11db22",
+      "title": "Israel x Iran ceasefire continues through December 6?",
       "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-50k-november-30-december-6-2026",
-      "probability": 80,
-      "closesAt": "2026-12-07T05:00:00.000Z",
-      "volume": 343801.910346
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x75d325a36d03eb3f4480329b25c440bd183c07cd3b7f294ce113fbbc78db26f9",
-      "title": "Will Bitcoin dip to $48,000 November 30-December 6?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-48k-november-30-december-6-2026",
-      "probability": 50,
-      "closesAt": "2026-12-07T05:00:00.000Z",
-      "volume": 323775.0892139999
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x01817f147feddd9901b6cb9cafa5b8cd21000000000000000000000000000000",
-      "title": "Will Bitcoin dip to $50,000 in December?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-50k-in-december-2026",
-      "probability": 89,
-      "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 288078.56302799995
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x0401e537128d1aefbbdd974d9cc315aca875c629810205e462edebc379981066",
-      "title": "Will Bitcoin dip to $46,000 November 30-December 6?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-46k-november-30-december-6-2026",
-      "probability": 30,
-      "closesAt": "2026-12-07T05:00:00.000Z",
-      "volume": 264813.834901
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x2116e4492c098ac5abe6fd859f450f2684a4d662349f213f6065fb04c0885869",
-      "title": "Will Bitcoin reach $62,000 November 30-December 6?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-62k-november-30-december-6-2026",
-      "probability": 2,
-      "closesAt": "2026-12-07T05:00:00.000Z",
-      "volume": 230914.34084199998
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x6b1e24483a166e3e0b197003075f65a2e5c91b83e3293fb25990fdd379f6f878",
-      "title": "Will Anthropic's valuation hit (HIGH) $1.6T by December 31?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-anthropics-valuation-hit-high-1pt6t-by-december-31",
-      "probability": 99,
-      "closesAt": "2027-01-05T04:59:00.000Z",
-      "volume": 210089.516996
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x01c73c9627c37b3a4a59e75e98a3573908000000000000000000000000000000",
-      "title": "Will Bitcoin reach $70,000 in December?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-70k-in-december-2026",
-      "probability": 8,
-      "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 171260.98533300002
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x013248cc25c522602df75d8c2fc5ccba3b000000000000000000000000000000",
-      "title": "Will Bitcoin dip to $45,000 in December?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-45k-in-december-2026",
-      "probability": 48,
-      "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 137726.129629
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x01ac3f8ff3aecc7715fd281c0f1448f2da000000000000000000000000000000",
-      "title": "Will Bitcoin dip to $47,500 in December?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-47pt5k-in-december-2026",
-      "probability": 68,
-      "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 134448.11391800002
+      "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-through-december-6",
+      "probability": 97,
+      "closesAt": "2026-12-07T04:59:00.000Z",
+      "volume": 275390.08776300005
     },
     {
       "source": "polymarket",
@@ -358,49 +298,69 @@
       "title": "Will the price of Bitcoin be above $50,000 on December 5?",
       "category": "",
       "url": "https://polymarket.com/event/bitcoin-above-50k-on-december-5-2026",
-      "probability": 63,
+      "probability": 4,
       "closesAt": "2026-12-05T17:00:00.000Z",
-      "volume": 125902.528495
+      "volume": 261074.94225900003
     },
     {
       "source": "polymarket",
-      "sourceId": "0x98186f808c1bf00add4f7928535a1ff7e70bf61560b3693185aa836c8de140f6",
-      "title": "Will Bitcoin dip to $42,000 November 30-December 6?",
+      "sourceId": "0x01c73c9627c37b3a4a59e75e98a3573908000000000000000000000000000000",
+      "title": "Will Bitcoin reach $70,000 in December?",
       "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-42k-november-30-december-6-2026",
-      "probability": 10,
-      "closesAt": "2026-12-07T05:00:00.000Z",
-      "volume": 94966.89025799998
+      "url": "https://polymarket.com/event/will-bitcoin-reach-70k-in-december-2026",
+      "probability": 6,
+      "closesAt": "2027-01-01T05:00:00.000Z",
+      "volume": 220903.942774
     },
     {
       "source": "polymarket",
-      "sourceId": "0xd3322de35d396382e6dc916e2412107288071043322233ad45bd0ce681388420",
-      "title": "Will AS Roma win on 2026-12-04?",
-      "category": "soccer",
-      "url": "https://polymarket.com/event/sea-bol-rom-2026-12-04",
-      "probability": 55,
-      "closesAt": "2026-12-04T19:45:00.000Z",
-      "volume": 78692.204554
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x53b04675a7b757a7185ab41a329bf20309ff9c2bff330241d472790d88d748be",
-      "title": "Will Bitcoin dip to $44,000 November 30-December 6?",
+      "sourceId": "0x9571fce8322420dc52c77ddde775b787214c6f4bd4d93eacf96e028ed2b97f72",
+      "title": "Will the price of Bitcoin be above $54,000 on December 5?",
       "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-44k-november-30-december-6-2026",
-      "probability": 17,
-      "closesAt": "2026-12-07T05:00:00.000Z",
-      "volume": 69103.53424400001
+      "url": "https://polymarket.com/event/bitcoin-above-54k-on-december-5-2026",
+      "probability": 1,
+      "closesAt": "2026-12-05T17:00:00.000Z",
+      "volume": 192772.535886
     },
     {
       "source": "polymarket",
-      "sourceId": "0x2b578840a32bc4322d4ab51e33ca94b704a04023cadd03d3bfd8fcf0498ad464",
-      "title": "Will Arsenal FC win on 2026-12-06?",
-      "category": "soccer",
-      "url": "https://polymarket.com/event/epl-tot-ars-2026-12-06",
-      "probability": 50,
-      "closesAt": "2026-12-06T16:30:00.000Z",
-      "volume": 46911.438174999996
+      "sourceId": "0xea5d0180be9494ba21cad0dbf434225e60abad2a85979d8d71cb25b1dcce7b1a",
+      "title": "Will the price of Bitcoin be above $52,000 on December 5?",
+      "category": "",
+      "url": "https://polymarket.com/event/bitcoin-above-52k-on-december-5-2026",
+      "probability": 1,
+      "closesAt": "2026-12-05T17:00:00.000Z",
+      "volume": 165496.45170900002
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x01415f177a786fa820888086f521da8d39000000000000000000000000000000",
+      "title": "Will Bitcoin reach $72,500 in December?",
+      "category": "",
+      "url": "https://polymarket.com/event/will-bitcoin-reach-72pt5k-in-december-2026",
+      "probability": 4,
+      "closesAt": "2027-01-01T05:00:00.000Z",
+      "volume": 147324.296927
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x450d14a253442ebd44ddd36d65575befacca38060ccd44689226bdee9bf0215a",
+      "title": "Will Bitcoin dip to $40,000 November 30-December 6?",
+      "category": "",
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-40k-november-30-december-6-2026",
+      "probability": 29,
+      "closesAt": "2026-12-07T05:00:00.000Z",
+      "volume": 146230.72530199998
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x0f27f35043317a32f7f19f719b348bd07abc9143bfbaf45434e4bc5c9aba0083",
+      "title": "Will the price of Ethereum be above $1,400 on December 5?",
+      "category": "",
+      "url": "https://polymarket.com/event/ethereum-above-1400-on-december-5-2026",
+      "probability": 62,
+      "closesAt": "2026-12-05T17:00:00.000Z",
+      "volume": 143708.337768
     },
     {
       "source": "polymarket",
@@ -408,9 +368,89 @@
       "title": "Will FC Barcelona win on 2026-12-05?",
       "category": "soccer",
       "url": "https://polymarket.com/event/lal-bar-cel-2026-12-05",
-      "probability": 86,
+      "probability": 84,
       "closesAt": "2026-12-05T20:00:00.000Z",
-      "volume": 45369.348524999994
+      "volume": 137790.135889
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x3836a8f4905f1306f01dc055fd93762edaedc43d48053bd76def91f2573058e9",
+      "title": "Will Bitcoin reach $60,000 November 30-December 6?",
+      "category": "",
+      "url": "https://polymarket.com/event/will-bitcoin-reach-60k-november-30-december-6-2026-from-december-2",
+      "probability": 1,
+      "closesAt": "2026-12-07T05:00:00.000Z",
+      "volume": 119954.16637599998
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x0145be1fef50fbc2708a367f788684c2f3000000000000000000000000000000",
+      "title": "Will Bitcoin reach $77,500 in December?",
+      "category": "",
+      "url": "https://polymarket.com/event/will-bitcoin-reach-77pt5k-in-december-2026",
+      "probability": 3,
+      "closesAt": "2027-01-01T05:00:00.000Z",
+      "volume": 114085.320758
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x01e578ca24fa5dc7a71dea8630e58a10bb000000000000000000000000000000",
+      "title": "Will Ethereum reach $3,000 in December?",
+      "category": "",
+      "url": "https://polymarket.com/event/will-ethereum-reach-3000-in-december-2026",
+      "probability": 2,
+      "closesAt": "2027-01-01T05:00:00.000Z",
+      "volume": 109108.97591900002
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x24c5a4ad3e9c7097ecaeb0e445d2efb0f978a8c89bfb0ac5e60abb35766c1a80",
+      "title": "Will Bitcoin reach $56,000 November 30-December 6?",
+      "category": "",
+      "url": "https://polymarket.com/event/will-bitcoin-reach-56k-november-30-december-6-2026",
+      "probability": 2,
+      "closesAt": "2026-12-07T05:00:00.000Z",
+      "volume": 83160.27928799999
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x70f76d725b6c1044f90652038c271f432615b0fb61ced537c88b6feb0fd32341",
+      "title": "Will Bitcoin reach $58,000 November 30-December 6?",
+      "category": "",
+      "url": "https://polymarket.com/event/will-bitcoin-reach-58k-november-30-december-6-2026",
+      "probability": 2,
+      "closesAt": "2026-12-07T05:00:00.000Z",
+      "volume": 81128.421732
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0xaf2138f746395fe70b022c905d2ea98ffb32f97f954a4f5a92a68a95cdff7b9f",
+      "title": "Will Elon Musk post 65-89 tweets from December 3 to December 5, 2026?",
+      "category": "",
+      "url": "https://polymarket.com/event/elon-musk-of-tweets-december-3-december-5-2026-65-89",
+      "probability": 1,
+      "closesAt": "2026-12-05T17:00:00.000Z",
+      "volume": 80179.692238
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x888aed40921b4d02daa49d1cedc37be99df0203ca8c1fef923c33067b41bca41",
+      "title": "Will Elon Musk post 165-189 tweets from December 3 to December 5, 2026?",
+      "category": "",
+      "url": "https://polymarket.com/event/elon-musk-of-tweets-december-3-december-5-2026-165-189",
+      "probability": 1,
+      "closesAt": "2026-12-05T17:00:00.000Z",
+      "volume": 73194.828124
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x15de074874608eebe7dc4f0747334563470d636b506f54a274b02a0da9c8e581",
+      "title": "Will Stoke City FC vs. Queens Park Rangers FC end in a draw?",
+      "category": "soccer",
+      "url": "https://polymarket.com/event/elc-sto-qpr-2026-12-05",
+      "probability": 32,
+      "closesAt": "2026-12-05T15:00:00.000Z",
+      "volume": 47821.593604
     },
     {
       "source": "polymarket",
@@ -418,69 +458,29 @@
       "title": "Will RC Celta de Vigo win on 2026-12-05?",
       "category": "soccer",
       "url": "https://polymarket.com/event/lal-bar-cel-2026-12-05",
-      "probability": 5,
+      "probability": 6,
       "closesAt": "2026-12-05T20:00:00.000Z",
-      "volume": 40512.981615000004
+      "volume": 46558.941826
     },
     {
       "source": "polymarket",
-      "sourceId": "0x3148221c6f971c746f5a4fda67a60a81f10bfd76543bd8843a559cf430d0b3e1",
-      "title": "Manchester City punishment announced by December 18?",
+      "sourceId": "0xbd49ee275304eb78bf6ebe9f9d259e4e86a2f58634bf945d4f4bb54cafcc9da9",
+      "title": "Will Como 1907 win on 2026-12-05?",
       "category": "soccer",
-      "url": "https://polymarket.com/event/manchester-city-punishment-announced-by",
-      "probability": 12,
-      "closesAt": "2026-12-19T04:59:00.000Z",
-      "volume": 37569.436739
+      "url": "https://polymarket.com/event/sea-mon-com-2026-12-05",
+      "probability": 68,
+      "closesAt": "2026-12-05T14:00:00.000Z",
+      "volume": 38254.73864399998
     },
     {
       "source": "polymarket",
-      "sourceId": "0x3c19773db765a3f8be9898994d9ea538240e56e4395835123fb472a7ef0b3532",
-      "title": "Will Bologna FC 1909 win on 2026-12-04?",
+      "sourceId": "0x64686fa77fca7a64f183c77c99e190a24d5cd1acd997b507c9246e6060ac1f4a",
+      "title": "Will Real Racing Club win on 2026-12-05?",
       "category": "soccer",
-      "url": "https://polymarket.com/event/sea-bol-rom-2026-12-04",
-      "probability": 21,
-      "closesAt": "2026-12-04T19:45:00.000Z",
-      "volume": 27287.433035
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x6eccc1f0ec54680dc5885f524d34ee4b91520935dc51b982e915f7dad48f31c1",
-      "title": "Manchester City punishment announced by December 4?",
-      "category": "soccer",
-      "url": "https://polymarket.com/event/manchester-city-punishment-announced-by",
-      "probability": 1,
-      "closesAt": "2026-12-05T04:59:00.000Z",
-      "volume": 24718.982223
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x9f870c911a1af4af0ee4f7413bffd0971a06fb0e566321baa62a406b864b44fc",
-      "title": "Will Liverpool FC win on 2026-12-05?",
-      "category": "soccer",
-      "url": "https://polymarket.com/event/epl-che-liv-2026-12-05",
-      "probability": 48,
-      "closesAt": "2026-12-05T12:30:00.000Z",
-      "volume": 18999.574846999996
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0xba4228e8215c35b2a8e9f87bbed3d7c6730b58f170314d30a0817a9a32def01b",
-      "title": "Will Bologna FC 1909 vs. AS Roma end in a draw?",
-      "category": "soccer",
-      "url": "https://polymarket.com/event/sea-bol-rom-2026-12-04",
-      "probability": 27,
-      "closesAt": "2026-12-04T19:45:00.000Z",
-      "volume": 18567.641446000005
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0xdfb674d9eb1ca2f4b1c38d36562b725d6dca8364b3b1eea2dafc773608959c80",
-      "title": "Will Paris Saint-Germain FC win on 2026-12-04?",
-      "category": "soccer",
-      "url": "https://polymarket.com/event/fl1-tou-psg-2026-12-04",
-      "probability": 69,
-      "closesAt": "2026-12-04T19:45:00.000Z",
-      "volume": 18248.825431
+      "url": "https://polymarket.com/event/lal-rrc-dep-2026-12-05",
+      "probability": 41,
+      "closesAt": "2026-12-05T13:00:00.000Z",
+      "volume": 35380.452163999995
     },
     {
       "source": "polymarket",
@@ -488,19 +488,9 @@
       "title": "Will FC Barcelona win on 2026-12-08?",
       "category": "soccer",
       "url": "https://polymarket.com/event/ucl-fcb-mnc-2026-12-08",
-      "probability": 51,
+      "probability": 53,
       "closesAt": "2026-12-08T20:00:00.000Z",
-      "volume": 17297.924686
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x8b7565baa0b691254dd7068bccd915631f2b559720d64e2c375791e1872bdf6a",
-      "title": "Will Coventry City FC win on 2026-12-05?",
-      "category": "soccer",
-      "url": "https://polymarket.com/event/epl-mun-cov-2026-12-05",
-      "probability": 17,
-      "closesAt": "2026-12-05T15:00:00.000Z",
-      "volume": 15509.257864
+      "volume": 28520.810501
     },
     {
       "source": "polymarket",
@@ -508,19 +498,79 @@
       "title": "Will Manchester United FC win on 2026-12-05?",
       "category": "soccer",
       "url": "https://polymarket.com/event/epl-mun-cov-2026-12-05",
-      "probability": 63,
+      "probability": 62,
       "closesAt": "2026-12-05T15:00:00.000Z",
-      "volume": 10846.401232999999
+      "volume": 28022.983014
     },
     {
       "source": "polymarket",
-      "sourceId": "0x7ffa04dc810b47592bba45403b2b42ab84965a4f75088df736aec2005a21bbf7",
-      "title": "Will Sporting CP win on 2026-12-04?",
+      "sourceId": "0xffa065d952f430017083ca58e9debbf978067d5f7922c486df1d3fe28b869a36",
+      "title": "Will SC Freiburg win on 2026-12-05?",
       "category": "soccer",
-      "url": "https://polymarket.com/event/por-spo-csm-2026-12-04",
-      "probability": 85,
-      "closesAt": "2026-12-04T20:15:00.000Z",
-      "volume": 9801.902808
+      "url": "https://polymarket.com/event/bun-fre-hof-2026-12-05",
+      "probability": 53,
+      "closesAt": "2026-12-05T14:30:00.000Z",
+      "volume": 28010.759431000002
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x8b7565baa0b691254dd7068bccd915631f2b559720d64e2c375791e1872bdf6a",
+      "title": "Will Coventry City FC win on 2026-12-05?",
+      "category": "soccer",
+      "url": "https://polymarket.com/event/epl-mun-cov-2026-12-05",
+      "probability": 18,
+      "closesAt": "2026-12-05T15:00:00.000Z",
+      "volume": 24338.304845
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x5c8415149fef705a2c884d7e40ab73a1933c8f554fa30fccb22719b76f538899",
+      "title": "Will Manchester City FC win on 2026-12-05?",
+      "category": "soccer",
+      "url": "https://polymarket.com/event/epl-bre-mac-2026-12-05",
+      "probability": 47,
+      "closesAt": "2026-12-05T20:00:00.000Z",
+      "volume": 19459.931368999998
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x3aa44d193e82448e6f48781ab75ccf84cccf0b26b57c33c27b934fa8442ff14a",
+      "title": "Will Stoke City FC win on 2026-12-05?",
+      "category": "soccer",
+      "url": "https://polymarket.com/event/elc-sto-qpr-2026-12-05",
+      "probability": 36,
+      "closesAt": "2026-12-05T15:00:00.000Z",
+      "volume": 18056.739262000003
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0xc3863032001056d762bdfe6cc314332c722f2cd520e54b3cae5e831868fe5b29",
+      "title": "Will AFC Bournemouth win on 2026-12-05?",
+      "category": "soccer",
+      "url": "https://polymarket.com/event/epl-bou-hul-2026-12-05",
+      "probability": 71,
+      "closesAt": "2026-12-05T15:00:00.000Z",
+      "volume": 14922.669692
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0xb512e6202596ca0b27297800aad60afcc9b82427aae68fe3a7b5bddce1108294",
+      "title": "Will Villarreal CF win on 2026-12-05?",
+      "category": "soccer",
+      "url": "https://polymarket.com/event/lal-vil-rso-2026-12-05",
+      "probability": 51,
+      "closesAt": "2026-12-05T17:30:00.000Z",
+      "volume": 13594.365706000002
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x9ffc4881464106b5e8a6bfa75f80475d850f48146f88c31db9c416e384e34820",
+      "title": "Will Queens Park Rangers FC win on 2026-12-05?",
+      "category": "soccer",
+      "url": "https://polymarket.com/event/elc-sto-qpr-2026-12-05",
+      "probability": 34,
+      "closesAt": "2026-12-05T15:00:00.000Z",
+      "volume": 11449.290069000002
     },
     {
       "source": "polymarket",
@@ -528,9 +578,39 @@
       "title": "Will SSC Napoli win on 2026-12-05?",
       "category": "soccer",
       "url": "https://polymarket.com/event/sea-nap-lec-2026-12-05",
-      "probability": 74,
+      "probability": 73,
       "closesAt": "2026-12-05T19:45:00.000Z",
-      "volume": 5950.584351999999
+      "volume": 11427.927196
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0xffef710e9bf003cf38364c572e56a67f3c03d3e4c640caa623264e1c0c5c8336",
+      "title": "Will US Lecce win on 2026-12-05?",
+      "category": "soccer",
+      "url": "https://polymarket.com/event/sea-nap-lec-2026-12-05",
+      "probability": 11,
+      "closesAt": "2026-12-05T19:45:00.000Z",
+      "volume": 11212.641677000001
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x76483f7e41579e1710f1041c4b63fab2ea01738a7df0d7b0af4d196da93fc638",
+      "title": "Will Manchester City FC win on 2026-12-08?",
+      "category": "soccer",
+      "url": "https://polymarket.com/event/ucl-fcb-mnc-2026-12-08",
+      "probability": 27,
+      "closesAt": "2026-12-08T20:00:00.000Z",
+      "volume": 6547.552647999999
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x02d11e522150d7dce049dc9ea45e55d869000300000000000000000000000100",
+      "title": "Will FK Radnicki 1923 Kragujevac vs. FK Partizan Belgrade end in a draw?",
+      "category": "soccer",
+      "url": "https://polymarket.com/event/srb-rkg-par-2026-12-06",
+      "probability": 52,
+      "closesAt": "2026-12-06T12:00:00.000Z",
+      "volume": 6108.710115000001
     },
     {
       "source": "polymarket",
@@ -540,67 +620,57 @@
       "url": "https://polymarket.com/event/lal-bar-cel-2026-12-05",
       "probability": 10,
       "closesAt": "2026-12-05T20:00:00.000Z",
-      "volume": 5008.230769999999
+      "volume": 5288.230769999999
     },
     {
       "source": "polymarket",
-      "sourceId": "0x76483f7e41579e1710f1041c4b63fab2ea01738a7df0d7b0af4d196da93fc638",
-      "title": "Will Manchester City FC win on 2026-12-08?",
+      "sourceId": "0x02d11e522150d7dce049dc9ea45e55d869000300000000000000000000000200",
+      "title": "Will FK Partizan Belgrade win on 2026-12-06?",
+      "category": "soccer",
+      "url": "https://polymarket.com/event/srb-rkg-par-2026-12-06",
+      "probability": 23,
+      "closesAt": "2026-12-06T12:00:00.000Z",
+      "volume": 4324.128377
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0xf966e43df9329ce43f751df3b1c9d8c45a0af443f95ec4ff57ab6513cc10afac",
+      "title": "Will Hull City AFC win on 2026-12-05?",
+      "category": "soccer",
+      "url": "https://polymarket.com/event/epl-bou-hul-2026-12-05",
+      "probability": 11,
+      "closesAt": "2026-12-05T15:00:00.000Z",
+      "volume": 4170.663262999999
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0xe5fe7bdafb27515b516845fde46f19c69e0415b5b3b35ac17cd3409950c331f1",
+      "title": "Will FC Barcelona vs. Manchester City FC end in a draw?",
       "category": "soccer",
       "url": "https://polymarket.com/event/ucl-fcb-mnc-2026-12-08",
-      "probability": 28,
+      "probability": 21,
       "closesAt": "2026-12-08T20:00:00.000Z",
-      "volume": 4811.142433999999
+      "volume": 3759.7419969999996
     },
     {
       "source": "polymarket",
-      "sourceId": "0xffef710e9bf003cf38364c572e56a67f3c03d3e4c640caa623264e1c0c5c8336",
-      "title": "Will US Lecce win on 2026-12-05?",
+      "sourceId": "0x2dcd8e785d410a449ec1f403ad300d447f7f1455e19cc625ab7059b2cf87faed",
+      "title": "Will Manchester United FC vs. Coventry City FC end in a draw?",
       "category": "soccer",
-      "url": "https://polymarket.com/event/sea-nap-lec-2026-12-05",
-      "probability": 10,
-      "closesAt": "2026-12-05T19:45:00.000Z",
-      "volume": 4670.8
+      "url": "https://polymarket.com/event/epl-mun-cov-2026-12-05",
+      "probability": 21,
+      "closesAt": "2026-12-05T15:00:00.000Z",
+      "volume": 3684.187985
     },
     {
       "source": "polymarket",
-      "sourceId": "0x5b8aad86dfddd6c178103808adaaf4b445b664f6e59fa109d46527322f7d50a7",
-      "title": "Will CS Marítimo win on 2026-12-04?",
+      "sourceId": "0xc5cfd190d259f118ff47a44ce9cbe4644374abb16f9e7e9d6a14f7f6a41f546d",
+      "title": "Will AFC Bournemouth vs. Hull City AFC end in a draw?",
       "category": "soccer",
-      "url": "https://polymarket.com/event/por-spo-csm-2026-12-04",
-      "probability": 4,
-      "closesAt": "2026-12-04T20:15:00.000Z",
-      "volume": 4306.869097
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x5364a90051fdd64d447207fe670842efab39bf873d37d88bbb77f7aa282a3577",
-      "title": "Will Toulouse FC win on 2026-12-04?",
-      "category": "soccer",
-      "url": "https://polymarket.com/event/fl1-tou-psg-2026-12-04",
-      "probability": 14,
-      "closesAt": "2026-12-04T19:45:00.000Z",
-      "volume": 4228.426153
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x021178631b1e7a2217876dc7e0974023e6039df56d9b599a7e1d33c5a0b08ed9",
-      "title": "Will Tottenham Hotspur FC win on 2026-12-06?",
-      "category": "soccer",
-      "url": "https://polymarket.com/event/epl-tot-ars-2026-12-06",
-      "probability": 23,
-      "closesAt": "2026-12-06T16:30:00.000Z",
-      "volume": 2584.1321669999998
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x635762800eec99e65426c710f2aee3f0028b27742084b9618deccd51bee68859",
-      "title": "Will Chelsea FC win on 2026-12-05?",
-      "category": "soccer",
-      "url": "https://polymarket.com/event/epl-che-liv-2026-12-05",
-      "probability": 28,
-      "closesAt": "2026-12-05T12:30:00.000Z",
-      "volume": 2372.102007
+      "url": "https://polymarket.com/event/epl-bou-hul-2026-12-05",
+      "probability": 19,
+      "closesAt": "2026-12-05T15:00:00.000Z",
+      "volume": 2289.6825670000003
     }
   ]
 }
