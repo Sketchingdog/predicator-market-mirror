@@ -1,26 +1,46 @@
 {
-  "fetchedAt": "2026-12-06T04:07:35.079Z",
+  "fetchedAt": "2026-12-07T04:23:30.960Z",
   "failedSources": [],
   "questions": [
+    {
+      "source": "polymarket",
+      "sourceId": "0x5db999fad322cea2914535aae5517060c3f80ad6d8c0231cde2124a434d16846",
+      "title": "Will the U.S. invade Iran before 2027?",
+      "category": "",
+      "url": "https://polymarket.com/event/will-the-us-invade-iran-before-2027",
+      "probability": 4,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 82892254.27155802
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x0b4cc3b739e1dfe5d73274740e7308b6fb389c5af040c3a174923d928d134bee",
+      "title": "Will Jesus Christ return before 2027?",
+      "category": "",
+      "url": "https://polymarket.com/event/will-jesus-christ-return-before-2027",
+      "probability": 1,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 70401513.56600201
+    },
     {
       "source": "polymarket",
       "sourceId": "0x747dc809fb79e1b05be09c42d6179459a58de2ef3e40f02484a4e1260f741f75",
       "title": "Will the US confirm that aliens exist before 2027?",
       "category": "",
       "url": "https://polymarket.com/event/will-the-us-confirm-that-aliens-exist-before-2027-789-924-249",
-      "probability": 2,
+      "probability": 1,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 48635534.794337004
+      "volume": 49156255.084956
     },
     {
       "source": "polymarket",
-      "sourceId": "0x6bd56627aa21311850825edb27e53434a0e17a4f782be0086bc07f71eee00d0d",
-      "title": "Putin out as President of Russia by December 31, 2026?",
+      "sourceId": "0xd9fb1184af0064e5e34b129f5b79afa5a17b7e32f2953ab05efed82315fee6d4",
+      "title": "Will China invade Taiwan by end of 2026?",
       "category": "",
-      "url": "https://polymarket.com/event/putin-out-before-2027-346",
+      "url": "https://polymarket.com/event/will-china-invade-taiwan-before-2027",
       "probability": 1,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 29447554.157096
+      "volume": 48384211.109359995
     },
     {
       "source": "polymarket",
@@ -28,19 +48,19 @@
       "title": "Will there be no change in Fed interest rates after the December 2026 meeting?",
       "category": "",
       "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
-      "probability": 2,
+      "probability": 1,
       "closesAt": "2026-12-09T23:59:00.000Z",
-      "volume": 28192777.354299
+      "volume": 29597014.708313994
     },
     {
       "source": "polymarket",
-      "sourceId": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
-      "title": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+      "sourceId": "0x9cb23d04b2ded06147482076688b69b487a8d982c63ebdda2ab3678cf27cf390",
+      "title": "Clarity Act (H.R.3633) signed into law in 2026?",
       "category": "",
-      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
-      "probability": 97,
-      "closesAt": "2026-12-09T23:59:00.000Z",
-      "volume": 22655991.274496008
+      "url": "https://polymarket.com/event/clarity-act-signed-into-law-in-2026",
+      "probability": 2,
+      "closesAt": "2027-01-01T05:00:00.000Z",
+      "volume": 26498715.19180299
     },
     {
       "source": "polymarket",
@@ -50,7 +70,17 @@
       "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808634",
       "probability": 1,
       "closesAt": "2026-12-09T23:59:00.000Z",
-      "volume": 22410583.077184997
+      "volume": 23350210.668929998
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+      "title": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+      "category": "",
+      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
+      "probability": 97,
+      "closesAt": "2026-12-09T23:59:00.000Z",
+      "volume": 23257269.236775994
     },
     {
       "source": "polymarket",
@@ -60,17 +90,7 @@
       "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637",
       "probability": 1,
       "closesAt": "2026-12-09T23:59:00.000Z",
-      "volume": 20083632.682001006
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7",
-      "title": "Xi Jinping out before 2027?",
-      "category": "",
-      "url": "https://polymarket.com/event/xi-jinping-out-before-2027",
-      "probability": 1,
-      "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 18085759.363391
+      "volume": 20425366.754013002
     },
     {
       "source": "polymarket",
@@ -78,9 +98,9 @@
       "title": "Will Satoshi move any Bitcoin in 2026?",
       "category": "",
       "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
-      "probability": 5,
+      "probability": 4,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 17681302.239909
+      "volume": 20333086.568387
     },
     {
       "source": "polymarket",
@@ -90,17 +110,17 @@
       "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
       "probability": 1,
       "closesAt": "2026-12-09T23:59:00.000Z",
-      "volume": 15380026.371410001
+      "volume": 16403894.579581004
     },
     {
       "source": "polymarket",
-      "sourceId": "0x6fefc0438c7598b23531457c8c60541990d0786bd4bd9dfc3eabc8d95c291092",
-      "title": "Will Bitcoin reach $250,000 by December 31, 2026?",
+      "sourceId": "0x48b0b0bca515f68fccf95af4793dbd0edbfec1f8ec6e8df2c0f69ba74f8c4722",
+      "title": "Trump out as President before 2027?",
       "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-250000-by-december-31-2026-579-442",
+      "url": "https://polymarket.com/event/trump-out-as-president-before-2027",
       "probability": 1,
-      "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 6017754.994769999
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 16221071.015390003
     },
     {
       "source": "polymarket",
@@ -108,9 +128,9 @@
       "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
       "category": "",
       "url": "https://polymarket.com/event/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
-      "probability": 61,
+      "probability": 42,
       "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 5627697.336960002
+      "volume": 5868607.068682001
     },
     {
       "source": "polymarket",
@@ -118,9 +138,9 @@
       "title": "Will Bitcoin dip to $35,000 by December 31, 2026?",
       "category": "",
       "url": "https://polymarket.com/event/will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
-      "probability": 29,
+      "probability": 19,
       "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 5586695.793427
+      "volume": 5774017.366233001
     },
     {
       "source": "polymarket",
@@ -128,9 +148,9 @@
       "title": "Will Bitcoin dip to $15,000 by December 31, 2026?",
       "category": "",
       "url": "https://polymarket.com/event/will-bitcoin-dip-to-15000-by-december-31-2026-416-954-417-853-885-363-335-458-585-275-615-269-479-379-516-218-918-374-598-429-212",
-      "probability": 5,
+      "probability": 3,
       "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 5451760.30757
+      "volume": 5516510.842516999
     },
     {
       "source": "polymarket",
@@ -140,7 +160,27 @@
       "url": "https://polymarket.com/event/will-bitcoin-reach-90000-by-december-31-2026-113-862-581-343",
       "probability": 2,
       "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 4763161.025514999
+      "volume": 4879421.277833
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x1c4c6a698f0591ddf0c96e1beb56f8c75112ef849331bf3b0388f14830a7421d",
+      "title": "Israel x Iran ceasefire continues through December 31?",
+      "category": "",
+      "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-through-december-31-415",
+      "probability": 84,
+      "closesAt": "2026-12-31T20:29:00.000Z",
+      "volume": 4630218.417109
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0xf2bf04609e7458df56c9bb4b1e051286dea11da1c944bbc1dafbcc6b76904e52",
+      "title": "NATO x Russia military clash by December 31, 2026?",
+      "category": "",
+      "url": "https://polymarket.com/event/nato-x-russia-military-clash-by-december-31-2026-244-538-582",
+      "probability": 12,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 4378729.780743
     },
     {
       "source": "polymarket",
@@ -148,9 +188,9 @@
       "title": "Another Fed rate hike in 2026?",
       "category": "",
       "url": "https://polymarket.com/event/another-fed-rate-hike-in-2026",
-      "probability": 98,
+      "probability": 99,
       "closesAt": "2026-12-10T04:59:00.000Z",
-      "volume": 3585071.244112001
+      "volume": 3719184.13975
     },
     {
       "source": "polymarket",
@@ -160,7 +200,7 @@
       "url": "https://polymarket.com/event/mls-cup-winner-2026",
       "probability": 1,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 3309143.5271930005
+      "volume": 3309143.527193001
     },
     {
       "source": "polymarket",
@@ -174,23 +214,23 @@
     },
     {
       "source": "polymarket",
-      "sourceId": "0xacb33346b59a2a3770e2391b7d1b0e77d8dcdcf840a66f5fa01d28db43c4e369",
-      "title": "Will Ethereum dip to $1,000 by December 31, 2026?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-ethereum-dip-to-1000-by-december-31-2026-273-175",
-      "probability": 21,
-      "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 2906107.8965930003
-    },
-    {
-      "source": "polymarket",
       "sourceId": "0xe4f4b614a6c2b4ecd8eb700d19c0e6533d3fbd1bc28193b2255394ef74006e6f",
       "title": "Will Avengers: Doomsday be the top grossing movie of 2026?",
       "category": "",
       "url": "https://polymarket.com/event/will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
-      "probability": 23,
+      "probability": 22,
       "closesAt": "2027-01-08T04:59:00.000Z",
-      "volume": 2828951.774445
+      "volume": 2955409.375648
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x602bf4a63f17aaccf05e62a9884f6abd6f01ca41c4ceb657d34957ed22b00179",
+      "title": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+      "category": "",
+      "url": "https://polymarket.com/event/jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
+      "probability": 12,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 2516500.360342
     },
     {
       "source": "polymarket",
@@ -204,33 +244,23 @@
     },
     {
       "source": "polymarket",
-      "sourceId": "0x602bf4a63f17aaccf05e62a9884f6abd6f01ca41c4ceb657d34957ed22b00179",
-      "title": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-      "category": "",
-      "url": "https://polymarket.com/event/jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-      "probability": 16,
-      "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 2324378.244733
-    },
-    {
-      "source": "polymarket",
       "sourceId": "0xe326d1abf5fb59b82ecfdff3348e75f90561eace327ba1bdc8d38d045ddbe775",
       "title": "Will Bitcoin dip to $25,000 by December 31, 2026?",
       "category": "",
       "url": "https://polymarket.com/event/will-bitcoin-dip-to-25000-by-december-31-2026-948-243-253-666-115-787-981-282-573-719-186-417-762-754-486-851-278-145-417-178-244",
-      "probability": 10,
+      "probability": 6,
       "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 2251054.1354050003
+      "volume": 2325402.149686
     },
     {
       "source": "polymarket",
-      "sourceId": "0xdd40580b22ac93932fdae14c22d6c59a05e02ebf2313ce3eebe60ebf16ad425e",
-      "title": "Will Charlotte FC win the 2026 MLS Cup?",
-      "category": "soccer",
-      "url": "https://polymarket.com/event/mls-cup-winner-2026",
-      "probability": 10,
+      "sourceId": "0x575d41dd1659790a3d92bcd3c078d5d6a9f0f5d16c9a828e600cc85d1d08ea37",
+      "title": "Russia military action against an EU country by December 31, 2026?",
+      "category": "",
+      "url": "https://polymarket.com/event/russia-military-action-against-eu-country-by-december-31-2026",
+      "probability": 8,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 2051364.410009
+      "volume": 2168410.144396
     },
     {
       "source": "polymarket",
@@ -238,9 +268,19 @@
       "title": "Will Bitcoin dip to $30,000 by December 31, 2026?",
       "category": "",
       "url": "https://polymarket.com/event/will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237",
-      "probability": 16,
+      "probability": 10,
       "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 1947454.1222069997
+      "volume": 2087772.8997499999
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0xdd40580b22ac93932fdae14c22d6c59a05e02ebf2313ce3eebe60ebf16ad425e",
+      "title": "Will Charlotte FC win the 2026 MLS Cup?",
+      "category": "soccer",
+      "url": "https://polymarket.com/event/mls-cup-winner-2026",
+      "probability": 15,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 2051906.1605280002
     },
     {
       "source": "polymarket",
@@ -258,9 +298,9 @@
       "title": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
       "category": "",
       "url": "https://polymarket.com/event/will-spider-man-brand-new-day-be-the-top-grossing-movie-of-2026",
-      "probability": 77,
+      "probability": 78,
       "closesAt": "2027-01-08T04:59:00.000Z",
-      "volume": 1660831.5911770002
+      "volume": 1771240.16961
     },
     {
       "source": "polymarket",
@@ -268,9 +308,19 @@
       "title": "Will FC Cincinnati win the 2026 MLS Cup?",
       "category": "soccer",
       "url": "https://polymarket.com/event/mls-cup-winner-2026",
-      "probability": 6,
+      "probability": 1,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 1622984.514983
+      "volume": 1634891.924983
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0xd8a5843555ba95455a28d895660c07c59b615184bf4ae64893992f3504797d29",
+      "title": "Will Bitcoin dip to $10,000 by December 31, 2026?",
+      "category": "",
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-10000-by-december-31-2026-888-644-567-258-946-853-325-494-356-991",
+      "probability": 2,
+      "closesAt": "2027-01-01T05:00:00.000Z",
+      "volume": 1310268.808497
     },
     {
       "source": "polymarket",
@@ -294,53 +344,13 @@
     },
     {
       "source": "polymarket",
-      "sourceId": "0xd8a5843555ba95455a28d895660c07c59b615184bf4ae64893992f3504797d29",
-      "title": "Will Bitcoin dip to $10,000 by December 31, 2026?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-10000-by-december-31-2026-888-644-567-258-946-853-325-494-356-991",
-      "probability": 3,
-      "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 1241435.5117699997
-    },
-    {
-      "source": "polymarket",
       "sourceId": "0x3b08ae92e63b8d3c505a66f5b64979469cdf907894510f11b4cf5b2c7ac3dd27",
       "title": "Will San Jose Earthquakes win the 2026 MLS Cup?",
       "category": "soccer",
       "url": "https://polymarket.com/event/mls-cup-winner-2026",
-      "probability": 4,
+      "probability": 1,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 1205514.709266
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x23fb92bb72604ff35bfe591b5506de47f1bf6632ed55c388baa4843118bf69fc",
-      "title": "Will Bitcoin dip to $20,000 by December 31, 2026?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-20000-by-december-31-2026-121-885-178-397-354-236-731-159-857",
-      "probability": 7,
-      "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 1135534.0357399997
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0xe681a6326237f3b17ce8622728b6cd104281dfe4d2b38f4520fd7f1734cf3469",
-      "title": "Will Bitcoin dip to $5,000 by December 31, 2026?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-5000-by-december-31-2026-jy3n-991-141-345-117-196-482-674-487-176-555",
-      "probability": 2,
-      "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 1113159.5505970002
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x575d41dd1659790a3d92bcd3c078d5d6a9f0f5d16c9a828e600cc85d1d08ea37",
-      "title": "Russia military action against an EU country by December 31, 2026?",
-      "category": "",
-      "url": "https://polymarket.com/event/russia-military-action-against-eu-country-by-december-31-2026",
-      "probability": 46,
-      "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 1010847.787152
+      "volume": 1217570.168732
     },
     {
       "source": "polymarket",
@@ -354,6 +364,16 @@
     },
     {
       "source": "polymarket",
+      "sourceId": "0x56165f5c4392da9f013c5e728cf0eec8c13d41855e0d9d4300680c0a4d480291",
+      "title": "AI lab announces P vs NP solution in 2026?",
+      "category": "",
+      "url": "https://polymarket.com/event/will-ai-solve-p-versus-np-in-2026",
+      "probability": 5,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 876310.8170500001
+    },
+    {
+      "source": "polymarket",
       "sourceId": "0xda7193e2495d3a9a68c31665d23f516bda7ddc8fe18a81f7dc56798873610236",
       "title": "Will New York City FC win the 2026 MLS Cup?",
       "category": "soccer",
@@ -364,23 +384,23 @@
     },
     {
       "source": "polymarket",
-      "sourceId": "0x799c35de1e5f3ebd75053643e020e6df9e9a3f477e3d6066eb0a8565f65d547f",
-      "title": "Will Bitcoin reach $180,000 by December 31, 2026?",
+      "sourceId": "0xe3962d8f54767d3485a541e44b9668f2bbd4788dbc4a3403d1d8f281ff4d12a6",
+      "title": "Will the average Ornn B300 rental price in December 2026 be above $12.00?",
       "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-180000-by-december-31-2026-629-622-598",
-      "probability": 1,
-      "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 729993.499493
+      "url": "https://polymarket.com/event/b300-average-rental-price-in-december-2026-above-12pt00",
+      "probability": 7,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 640362.818305
     },
     {
       "source": "polymarket",
-      "sourceId": "0x9affeb38bce1e9a6de30e9ecada1ecfaf636574d3961cf3b9177299786214234",
-      "title": "Will Bitcoin reach $170,000 by December 31, 2026?",
+      "sourceId": "0xcb2e074d28ebe46a5320b49e0f61f4983e5d95b29cd89a9279d61f0591c1d90d",
+      "title": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
       "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-170000-by-december-31-2026-335-688-943",
-      "probability": 1,
-      "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 585755.38581
+      "url": "https://polymarket.com/event/h200-average-rental-price-in-december-2026-above-6pt25",
+      "probability": 48,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 562125.943098
     },
     {
       "source": "polymarket",
@@ -404,6 +424,16 @@
     },
     {
       "source": "polymarket",
+      "sourceId": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
+      "title": "Will FURIA Win the PGL Major Singapore 2026?",
+      "category": "",
+      "url": "https://polymarket.com/event/will-furia-win-the-pgl-major-singapore-2026-1793811600000",
+      "probability": 21,
+      "closesAt": "2026-12-15T04:59:00.000Z",
+      "volume": 497587.13400599995
+    },
+    {
+      "source": "polymarket",
       "sourceId": "0x0c71de9a9203b356c56f6e100a7cd166d5a38cfd0ec726adce6f4e2746b70040",
       "title": "Will Minnesota United FC win the 2026 MLS Cup?",
       "category": "soccer",
@@ -414,23 +444,13 @@
     },
     {
       "source": "polymarket",
-      "sourceId": "0xcc1a0771e0ed6f11efef458d427d7716c95a5ab86103437c458af9c8e2719e71",
-      "title": "Will the average Ornn B200 rental price in December 2026 be above $9.40?",
+      "sourceId": "0x8715e08c49db26dfdaa915c5bf9919e53c57d9ec5b20729f2b70514df3fbef1c",
+      "title": "Will the average Ornn H100 rental price in December 2026 be above $3.20?",
       "category": "",
-      "url": "https://polymarket.com/event/b200-average-rental-price-in-december-2026-above-9pt40",
-      "probability": 12,
+      "url": "https://polymarket.com/event/h100-average-rental-price-in-december-2026-above-3pt20",
+      "probability": 10,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 483137.088399
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x450d14a253442ebd44ddd36d65575befacca38060ccd44689226bdee9bf0215a",
-      "title": "Will Bitcoin dip to $40,000 November 30-December 6?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-40k-november-30-december-6-2026",
-      "probability": 17,
-      "closesAt": "2026-12-07T05:00:00.000Z",
-      "volume": 425927.99259099993
+      "volume": 456284.73118799995
     },
     {
       "source": "polymarket",
@@ -438,9 +458,19 @@
       "title": "Will Vancouver Whitecaps FC win the 2026 MLS Cup?",
       "category": "soccer",
       "url": "https://polymarket.com/event/mls-cup-winner-2026",
-      "probability": 40,
+      "probability": 51,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 416939.464997
+      "volume": 424507.31191099994
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x66724ca682bb4d0380d325127cce2294fd76ad95711ea2b1e4e7649fc9d4dd20",
+      "title": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
+      "category": "",
+      "url": "https://polymarket.com/event/h200-average-rental-price-in-december-2026-above-6pt00",
+      "probability": 62,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 421761.082321
     },
     {
       "source": "polymarket",
@@ -454,13 +484,23 @@
     },
     {
       "source": "polymarket",
-      "sourceId": "0xe986ebeb0ef062418701c7b2d830005ceb6fd2a6af4c6267a65eb7e5bc11db22",
-      "title": "Israel x Iran ceasefire continues through December 6?",
+      "sourceId": "0x44048ad73ea26ad044d02fdd90dc32c18a361bfe4a1fbeddb5a3adbf9c21ac90",
+      "title": "Will FUT Win the PGL Major Singapore 2026?",
       "category": "",
-      "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-through-december-6",
-      "probability": 99,
-      "closesAt": "2026-12-07T04:59:00.000Z",
-      "volume": 370180.849757
+      "url": "https://polymarket.com/event/will-fut-win-the-pgl-major-singapore-2026-1793811600000",
+      "probability": 15,
+      "closesAt": "2026-12-15T04:59:00.000Z",
+      "volume": 382670.04684299993
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
+      "title": "Next Israeli government formed by December 15, 2026?",
+      "category": "",
+      "url": "https://polymarket.com/event/next-israeli-government-formed-by-december-15-2026",
+      "probability": 89,
+      "closesAt": "2026-12-16T04:59:00.000Z",
+      "volume": 373965.271966
     },
     {
       "source": "polymarket",
@@ -484,16 +524,6 @@
     },
     {
       "source": "polymarket",
-      "sourceId": "0x01c73c9627c37b3a4a59e75e98a3573908000000000000000000000000000000",
-      "title": "Will Bitcoin reach $70,000 in December?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-70k-in-december-2026",
-      "probability": 4,
-      "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 281832.97710300004
-    },
-    {
-      "source": "polymarket",
       "sourceId": "0x453030e67b67b385dd40b3211850a7a451235d8f8ed041589ed387d28252692b",
       "title": "Will Philadelphia Union win the 2026 MLS Cup?",
       "category": "soccer",
@@ -501,16 +531,6 @@
       "probability": 1,
       "closesAt": "2027-01-01T04:59:00.000Z",
       "volume": 267342.369628
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
-      "title": "Will Bitcoin dip to $40,000 in December?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-40k-in-december-2026",
-      "probability": 63,
-      "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 208856.31778199997
     },
     {
       "source": "polymarket",
@@ -524,16 +544,6 @@
     },
     {
       "source": "polymarket",
-      "sourceId": "0x013b5a466186f04d655c9e712cde41c01c000000000000000000000000000000",
-      "title": "Will Bitcoin dip to $37,500 in December?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-37pt5k-in-december-2026",
-      "probability": 45,
-      "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 158082.2874
-    },
-    {
-      "source": "polymarket",
       "sourceId": "0xf7b1b44658d158d01922745364ca2734fc4c24ed5f0ba165fde0264eb81b607f",
       "title": "Will Colorado Rapids win the 2026 MLS Cup?",
       "category": "soccer",
@@ -541,6 +551,26 @@
       "probability": 1,
       "closesAt": "2027-01-01T04:59:00.000Z",
       "volume": 151149.87511400002
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x0d55bc6d3a106797c54c0b05987325a0709b77e834aa7aa927db7e75942c89dc",
+      "title": "Will Take-Two report between 12 million and 15 million GTA VI units sold before 2027?",
+      "category": "",
+      "url": "https://polymarket.com/event/how-many-gta-vi-units-sold-reported-before-2027-12m-to-15m",
+      "probability": 1,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 148127.38174799999
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x01d04171e1330e36fb862e33407de15ce4000000000000000000000000000000",
+      "title": "Will Bitcoin dip to $35,000 in December?",
+      "category": "",
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-35k-in-december-2026",
+      "probability": 21,
+      "closesAt": "2027-01-01T05:00:00.000Z",
+      "volume": 142554.665686
     },
     {
       "source": "polymarket",
@@ -554,13 +584,13 @@
     },
     {
       "source": "polymarket",
-      "sourceId": "0x3b8ac3e29933893ede723508e9f479379452665f8c85bc6a10dd213a54e954fd",
-      "title": "Will Sporting Kansas City win the 2026 MLS Cup?",
-      "category": "soccer",
-      "url": "https://polymarket.com/event/mls-cup-winner-2026",
+      "sourceId": "0x02dab9ae5c734d91e5defc8ccef5029773000a00000000000000000000000200",
+      "title": "Will Elon Musk post 65-89 tweets from December 5 to December 7, 2026?",
+      "category": "",
+      "url": "https://polymarket.com/event/elon-musk-of-tweets-december-5-december-7-2026-65-89",
       "probability": 1,
-      "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 122129.030026
+      "closesAt": "2026-12-07T17:00:00.000Z",
+      "volume": 132417.454085
     },
     {
       "source": "polymarket",
@@ -568,9 +598,19 @@
       "title": "Will St. Louis City SC win the 2026 MLS Cup?",
       "category": "soccer",
       "url": "https://polymarket.com/event/mls-cup-winner-2026",
-      "probability": 7,
+      "probability": 14,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 121828.39344000001
+      "volume": 123370.57226700003
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x3b8ac3e29933893ede723508e9f479379452665f8c85bc6a10dd213a54e954fd",
+      "title": "Will Sporting Kansas City win the 2026 MLS Cup?",
+      "category": "soccer",
+      "url": "https://polymarket.com/event/mls-cup-winner-2026",
+      "probability": 1,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 122129.030026
     },
     {
       "source": "polymarket",
@@ -584,33 +624,23 @@
     },
     {
       "source": "polymarket",
-      "sourceId": "0xb3efdaa857775927cf3c8f9f11f212ee774a4ee13f09c197cadf88a93ec8b6a4",
-      "title": "Will Bitcoin reach $52,000 November 30-December 6?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-52k-november-30-december-6-2026",
-      "probability": 3,
-      "closesAt": "2026-12-07T05:00:00.000Z",
-      "volume": 110838.501032
-    },
-    {
-      "source": "polymarket",
       "sourceId": "0xfd400a600d2344802c8d2bd19bd837e94e7dae1d37a1057254442d8a3db0936c",
       "title": "Will FC Dallas win the 2026 MLS Cup?",
       "category": "soccer",
       "url": "https://polymarket.com/event/mls-cup-winner-2026",
-      "probability": 10,
+      "probability": 1,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 110113.41077699997
+      "volume": 117214.979542
     },
     {
       "source": "polymarket",
-      "sourceId": "0x5092b7f65f0dcfce9ed293bf1ccb2f69ec48ea1e1fc9ea44de6e26682bdd8455",
-      "title": "Will Bitcoin reach $54,000 November 30-December 6?",
+      "sourceId": "0x8d8cf910a16dea5e7e5fa769459c5647901daee6f354a3237ee3490288a207e2",
+      "title": "Will Elon Musk post 260-279 tweets from December 1 to December 8, 2026?",
       "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-54k-november-30-december-6-2026-from-december-4",
-      "probability": 2,
-      "closesAt": "2026-12-07T05:00:00.000Z",
-      "volume": 104645.16363699999
+      "url": "https://polymarket.com/event/elon-musk-of-tweets-december-1-december-8-2026-260-279",
+      "probability": 1,
+      "closesAt": "2026-12-08T17:00:00.000Z",
+      "volume": 116665.113943
     },
     {
       "source": "polymarket",
@@ -621,16 +651,6 @@
       "probability": 1,
       "closesAt": "2027-01-01T04:59:00.000Z",
       "volume": 103855.09643500003
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x01a1750b4b41254dad1926aa3623adb3a1000000000000000000000000000000",
-      "title": "Will Bitcoin reach $52,500 in December?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-52pt5k-in-december-2026",
-      "probability": 44,
-      "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 86471.79100900001
     },
     {
       "source": "polymarket",
@@ -650,27 +670,17 @@
       "url": "https://polymarket.com/event/mls-cup-winner-2026",
       "probability": 22,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 78749.07423700001
+      "volume": 79962.727343
     },
     {
       "source": "polymarket",
-      "sourceId": "0x0d55bc6d3a106797c54c0b05987325a0709b77e834aa7aa927db7e75942c89dc",
-      "title": "Will Take-Two report between 12 million and 15 million GTA VI units sold before 2027?",
-      "category": "",
-      "url": "https://polymarket.com/event/how-many-gta-vi-units-sold-reported-before-2027-12m-to-15m",
-      "probability": 2,
-      "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 73423.72437
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x2b578840a32bc4322d4ab51e33ca94b704a04023cadd03d3bfd8fcf0498ad464",
-      "title": "Will Arsenal FC win on 2026-12-06?",
+      "sourceId": "0x7f445846e3430abfe555e4b1440e1a4ea3784b04cd5350c2afdf3e5ecbe6664e",
+      "title": "Will FC Barcelona win on 2026-12-08?",
       "category": "soccer",
-      "url": "https://polymarket.com/event/epl-tot-ars-2026-12-06",
-      "probability": 50,
-      "closesAt": "2026-12-06T16:30:00.000Z",
-      "volume": 68848.76387299999
+      "url": "https://polymarket.com/event/ucl-fcb-mnc-2026-12-08",
+      "probability": 49,
+      "closesAt": "2026-12-08T20:00:00.000Z",
+      "volume": 66688.315889
     },
     {
       "source": "polymarket",
@@ -684,83 +694,73 @@
     },
     {
       "source": "polymarket",
-      "sourceId": "0x7f445846e3430abfe555e4b1440e1a4ea3784b04cd5350c2afdf3e5ecbe6664e",
-      "title": "Will FC Barcelona win on 2026-12-08?",
+      "sourceId": "0x36abeeccf555bebc555c6554d11626905306fe9595ba6ef500a31191c1928ea2",
+      "title": "Will Cruz Azul win the 2026 Liga MX Apertura?",
       "category": "soccer",
-      "url": "https://polymarket.com/event/ucl-fcb-mnc-2026-12-08",
-      "probability": 52,
-      "closesAt": "2026-12-08T20:00:00.000Z",
-      "volume": 47591.52063
+      "url": "https://polymarket.com/event/liga-mx-2026-apertura-champion-20260713222753208",
+      "probability": 47,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 51032.92122
     },
     {
       "source": "polymarket",
-      "sourceId": "0x8798119922c1943d472de4b56e1f55f41376eb49662ba46e03a30718b33fbc1e",
-      "title": "Will Paris Saint-Germain FC win on 2026-12-08?",
+      "sourceId": "0x2f0ab5afd376cc099a70b81f7952ae64776811010f9311cac2fc190acf56d0f7",
+      "title": "Will Guadalajara win the 2026 Liga MX Apertura?",
       "category": "soccer",
-      "url": "https://polymarket.com/event/ucl-ast-psg-2026-12-08",
-      "probability": 52,
-      "closesAt": "2026-12-08T20:00:00.000Z",
-      "volume": 39348.97654699999
+      "url": "https://polymarket.com/event/liga-mx-2026-apertura-champion-20260713222753208",
+      "probability": 53,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 49582.203545000004
     },
     {
       "source": "polymarket",
-      "sourceId": "0x8658aa9b486fd8d3963d5dca447771110db521fac4676df830963b01e978fb42",
-      "title": "Will SS Lazio win on 2026-12-06?",
+      "sourceId": "0xe67f54cb9cf5b49deb9771e33a9aada37311712212c54cc97d81787da72d805f",
+      "title": "Will Monterrey win the 2026 Liga MX Apertura?",
       "category": "soccer",
-      "url": "https://polymarket.com/event/sea-laz-ata-2026-12-06",
-      "probability": 48,
-      "closesAt": "2026-12-06T14:00:00.000Z",
-      "volume": 21911.906181000002
+      "url": "https://polymarket.com/event/liga-mx-2026-apertura-champion-20260713222753208",
+      "probability": 1,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 36145.03301300001
     },
     {
       "source": "polymarket",
-      "sourceId": "0x63e195f1269c6ee25d78b98936517e10e22e62efa8cbd99c22f9baaab8411aea",
-      "title": "Will Real Madrid CF win on 2026-12-06?",
+      "sourceId": "0x33d725108e9e9bdd0d826a3062f01be4f181c3b73cb58df8ccdf0658829aeb42",
+      "title": "Will Toluca win the 2026 Liga MX Apertura?",
       "category": "soccer",
-      "url": "https://polymarket.com/event/lal-bil-rea-2026-12-06",
-      "probability": 64,
-      "closesAt": "2026-12-06T15:15:00.000Z",
-      "volume": 21141.740862
+      "url": "https://polymarket.com/event/liga-mx-2026-apertura-champion-20260713222753208",
+      "probability": 1,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 34892.689723
     },
     {
       "source": "polymarket",
-      "sourceId": "0xcf804c36c63a79638d3f4b5bc20a39c6cc114378bd062f190227e13f32ba109d",
-      "title": "Will RB Leipzig win on 2026-12-08?",
+      "sourceId": "0x2bc21f983c1d07b29e496bba2ba44a07471b2dacbcc5d839a711db197e51a387",
+      "title": "Will Real Madrid CF win on 2026-12-09?",
       "category": "soccer",
-      "url": "https://polymarket.com/event/ucl-mnu-rbl-2026-12-08",
-      "probability": 30,
-      "closesAt": "2026-12-08T20:00:00.000Z",
-      "volume": 15301.092586000002
+      "url": "https://polymarket.com/event/ucl-ars-rma-2026-12-09",
+      "probability": 34,
+      "closesAt": "2026-12-09T20:00:00.000Z",
+      "volume": 24999.311413000003
     },
     {
       "source": "polymarket",
-      "sourceId": "0x2248cf0a75cd8101e470e1c3f74c084e73ee6d05c60d5960431b001c9478a1b9",
-      "title": "Will Manchester United FC win on 2026-12-08?",
+      "sourceId": "0xaa46cf8d15e9ee7b72e863e62170a16a80c82bee846df5c679a63c907d050197",
+      "title": "Will América win the 2026 Liga MX Apertura?",
       "category": "soccer",
-      "url": "https://polymarket.com/event/ucl-mnu-rbl-2026-12-08",
-      "probability": 48,
-      "closesAt": "2026-12-08T20:00:00.000Z",
-      "volume": 14000.925407
+      "url": "https://polymarket.com/event/liga-mx-2026-apertura-champion-20260713222753208",
+      "probability": 1,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 24050.048475999996
     },
     {
       "source": "polymarket",
-      "sourceId": "0x22f1dd0814a1c0e40f489f15ce3cff6510d256873106138ccb4a333cbf8debcc",
-      "title": "Will BV Borussia 09 Dortmund win on 2026-12-06?",
+      "sourceId": "0x0293808a62c73ebb8366403da9ca5c64f3000300000000000000000000000000",
+      "title": "Will Málaga CF win on 2026-12-12?",
       "category": "soccer",
-      "url": "https://polymarket.com/event/bun-s04-dor-2026-12-06",
-      "probability": 61,
-      "closesAt": "2026-12-06T14:30:00.000Z",
-      "volume": 13296.712281999999
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x0ecf706aa71df0fa529fd9acf277bc33e0b187df0dd3b57bdd5c4efd9ceedb37",
-      "title": "Will Newcastle United FC win on 2026-12-06?",
-      "category": "soccer",
-      "url": "https://polymarket.com/event/epl-new-sun-2026-12-06",
-      "probability": 55,
-      "closesAt": "2026-12-06T14:00:00.000Z",
-      "volume": 10867.836863
+      "url": "https://polymarket.com/event/lal-mala-bar-2026-12-12",
+      "probability": 7,
+      "closesAt": "2026-12-12T17:30:00.000Z",
+      "volume": 23108.626631
     },
     {
       "source": "polymarket",
@@ -768,19 +768,19 @@
       "title": "Will Manchester City FC win on 2026-12-08?",
       "category": "soccer",
       "url": "https://polymarket.com/event/ucl-fcb-mnc-2026-12-08",
-      "probability": 28,
+      "probability": 30,
       "closesAt": "2026-12-08T20:00:00.000Z",
-      "volume": 8486.660559
+      "volume": 16312.867724
     },
     {
       "source": "polymarket",
-      "sourceId": "0x021178631b1e7a2217876dc7e0974023e6039df56d9b599a7e1d33c5a0b08ed9",
-      "title": "Will Tottenham Hotspur FC win on 2026-12-06?",
+      "sourceId": "0xdc6e1cc32a527e33e7b9ad4eeec9ee08a9284505174306d5eb1252930feddd7d",
+      "title": "Will Pumas UNAM win the 2026 Liga MX Apertura?",
       "category": "soccer",
-      "url": "https://polymarket.com/event/epl-tot-ars-2026-12-06",
-      "probability": 24,
-      "closesAt": "2026-12-06T16:30:00.000Z",
-      "volume": 6787.3036680000005
+      "url": "https://polymarket.com/event/liga-mx-2026-apertura-champion-20260713222753208",
+      "probability": 1,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 11271.778848999998
     },
     {
       "source": "polymarket",
@@ -788,29 +788,109 @@
       "title": "Will FC Barcelona vs. Manchester City FC end in a draw?",
       "category": "soccer",
       "url": "https://polymarket.com/event/ucl-fcb-mnc-2026-12-08",
-      "probability": 21,
+      "probability": 22,
       "closesAt": "2026-12-08T20:00:00.000Z",
-      "volume": 6563.823427
+      "volume": 9318.868996
     },
     {
       "source": "polymarket",
-      "sourceId": "0x81db2216c81e732c88a6a173ce67d9dcc268f847dedf7c943f91c17a8c2ba62e",
-      "title": "Will Sunderland AFC win on 2026-12-06?",
+      "sourceId": "0xd7a7e4176335f0a5f0ed27a0b2c947b6936559426404ee93067152ffa376dfb5",
+      "title": "Will Pachuca win the 2026 Liga MX Apertura?",
       "category": "soccer",
-      "url": "https://polymarket.com/event/epl-new-sun-2026-12-06",
-      "probability": 20,
-      "closesAt": "2026-12-06T14:00:00.000Z",
-      "volume": 5633.156714000001
+      "url": "https://polymarket.com/event/liga-mx-2026-apertura-champion-20260713222753208",
+      "probability": 1,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 8123.984862
     },
     {
       "source": "polymarket",
-      "sourceId": "0xe0e58de83e7c99c0e2c025c3429f37fb1b6e1ab42e981a52480b4dd946233ec9",
-      "title": "Will Tottenham Hotspur FC vs. Arsenal FC end in a draw?",
+      "sourceId": "0xd07b1d396f36c5a3fa5b440a420faa45628a7fccec5a0ec8f36e1e8ffad4027c",
+      "title": "Will Santos Laguna win the 2026 Liga MX Apertura?",
       "category": "soccer",
-      "url": "https://polymarket.com/event/epl-tot-ars-2026-12-06",
-      "probability": 28,
-      "closesAt": "2026-12-06T16:30:00.000Z",
-      "volume": 2968.931694
+      "url": "https://polymarket.com/event/liga-mx-2026-apertura-champion-20260713222753208",
+      "probability": 1,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 4778.835163999999
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x0293808a62c73ebb8366403da9ca5c64f3000300000000000000000000000100",
+      "title": "Will Málaga CF vs. FC Barcelona end in a draw?",
+      "category": "soccer",
+      "url": "https://polymarket.com/event/lal-mala-bar-2026-12-12",
+      "probability": 9,
+      "closesAt": "2026-12-12T17:30:00.000Z",
+      "volume": 4315.090204000001
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x36cae7ae334e59325697e8f9bc06474c435e28ac3ff4656b07086cfedcd73a0a",
+      "title": "Will Arsenal FC win on 2026-12-09?",
+      "category": "soccer",
+      "url": "https://polymarket.com/event/ucl-ars-rma-2026-12-09",
+      "probability": 44,
+      "closesAt": "2026-12-09T20:00:00.000Z",
+      "volume": 3616.873996
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x0293808a62c73ebb8366403da9ca5c64f3000300000000000000000000000200",
+      "title": "Will FC Barcelona win on 2026-12-12?",
+      "category": "soccer",
+      "url": "https://polymarket.com/event/lal-mala-bar-2026-12-12",
+      "probability": 86,
+      "closesAt": "2026-12-12T17:30:00.000Z",
+      "volume": 3466.01202
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0xfb69b0e24cfca7d849668366f5e9439a76e838dd825ab1bae1676b2d6e9cc5dd",
+      "title": "Will Tigres UANL win the 2026 Liga MX Apertura?",
+      "category": "soccer",
+      "url": "https://polymarket.com/event/liga-mx-2026-apertura-champion-20260713222753208",
+      "probability": 1,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 3168.02645
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0xcf3230a3bf21c53897e010eafab9c3161d6c50850a976488029a6a3e1f44106d",
+      "title": "Will Querétaro win the 2026 Liga MX Apertura?",
+      "category": "soccer",
+      "url": "https://polymarket.com/event/liga-mx-2026-apertura-champion-20260713222753208",
+      "probability": 1,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 2561.033047
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0xe074a3271a64e24f12a07546c880fc78e7c0cdd5abff22ab86d9432a15b59c64",
+      "title": "Will Tijuana win the 2026 Liga MX Apertura?",
+      "category": "soccer",
+      "url": "https://polymarket.com/event/liga-mx-2026-apertura-champion-20260713222753208",
+      "probability": 1,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 2322.3959999999997
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0xe88782895f6488077ea20a548340e1c5f1b465c0580ac6a7b348ee3428d8adb8",
+      "title": "Will Atlas win the 2026 Liga MX Apertura?",
+      "category": "soccer",
+      "url": "https://polymarket.com/event/liga-mx-2026-apertura-champion-20260713222753208",
+      "probability": 1,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 2171.538329
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x35122d328e4acc44b8a8e3a04cbca0e0290c7525010e2a10db2ca4db1e01228a",
+      "title": "Will Arsenal FC vs. Real Madrid CF end in a draw?",
+      "category": "soccer",
+      "url": "https://polymarket.com/event/ucl-ars-rma-2026-12-09",
+      "probability": 24,
+      "closesAt": "2026-12-09T20:00:00.000Z",
+      "volume": 2010.9304989999998
     }
   ]
 }
