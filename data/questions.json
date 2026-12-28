@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T02:41:38.149Z",
+  "fetchedAt": "2026-12-28T03:01:23.126Z",
   "failedSources": [],
   "questions": [
     {
@@ -10,17 +10,7 @@
       "url": "https://polymarket.com/event/will-the-us-invade-iran-before-2027",
       "probability": 1,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 85428431.64047
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x0b4cc3b739e1dfe5d73274740e7308b6fb389c5af040c3a174923d928d134bee",
-      "title": "Will Jesus Christ return before 2027?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-jesus-christ-return-before-2027",
-      "probability": 1,
-      "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 70766541.51472
+      "volume": 85779054.31022
     },
     {
       "source": "polymarket",
@@ -30,17 +20,7 @@
       "url": "https://polymarket.com/event/will-china-invade-taiwan-before-2027",
       "probability": 1,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 50145032.255207
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0xd595eb9b81885ff018738300c79047e3ec89e87294424f57a29a7fa9162bf116",
-      "title": "Will Trump acquire Greenland before 2027?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-trump-acquire-greenland-before-2027",
-      "probability": 1,
-      "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 36417220.085332
+      "volume": 50216714.095209
     },
     {
       "source": "polymarket",
@@ -50,7 +30,7 @@
       "url": "https://polymarket.com/event/will-the-iranian-regime-fall-by-the-end-of-2026",
       "probability": 1,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 35029252.513517
+      "volume": 35179315.422591
     },
     {
       "source": "polymarket",
@@ -60,7 +40,7 @@
       "url": "https://polymarket.com/event/putin-out-before-2027-346",
       "probability": 1,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 30871043.915461
+      "volume": 31117985.530983
     },
     {
       "source": "polymarket",
@@ -70,7 +50,7 @@
       "url": "https://polymarket.com/event/clarity-act-signed-into-law-in-2026",
       "probability": 1,
       "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 27352451.16454
+      "volume": 27411369.721449
     },
     {
       "source": "polymarket",
@@ -80,7 +60,7 @@
       "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
       "probability": 1,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 24332129.847623
+      "volume": 24648221.342742
     },
     {
       "source": "polymarket",
@@ -90,7 +70,7 @@
       "url": "https://polymarket.com/event/trump-out-as-president-before-2027",
       "probability": 1,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 20075507.594114
+      "volume": 20334157.803284
     },
     {
       "source": "polymarket",
@@ -100,17 +80,7 @@
       "url": "https://polymarket.com/event/strait-of-hormuz-traffic-returns-to-normal-by-december-31",
       "probability": 1,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 19860049.545089
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7",
-      "title": "Xi Jinping out before 2027?",
-      "category": "",
-      "url": "https://polymarket.com/event/xi-jinping-out-before-2027",
-      "probability": 1,
-      "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 19482203.536052
+      "volume": 19921111.328423
     },
     {
       "source": "polymarket",
@@ -120,7 +90,7 @@
       "url": "https://polymarket.com/event/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
       "probability": 3,
       "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 9068844.418481
+      "volume": 9170614.945822
     },
     {
       "source": "polymarket",
@@ -130,7 +100,7 @@
       "url": "https://polymarket.com/event/will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
       "probability": 1,
       "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 8457230.793888
+      "volume": 8545642.795765
     },
     {
       "source": "polymarket",
@@ -138,19 +108,9 @@
       "title": "US strike on Cuba by December 31?",
       "category": "",
       "url": "https://polymarket.com/event/us-strike-on-cuba-by-december-31",
-      "probability": 14,
+      "probability": 13,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 7687982.330327
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x67f3f8d0a0ecdfc008c99650284a4674388a8c3029b0eb7ca0abd65dde8d996f",
-      "title": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-nicols-maduro-be-the-leader-of-venezuela-end-of-2026",
-      "probability": 99,
-      "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 7130459.49856
+      "volume": 8376049.272245
     },
     {
       "source": "polymarket",
@@ -158,9 +118,9 @@
       "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
       "category": "",
       "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
-      "probability": 89,
+      "probability": 90,
       "closesAt": "2027-01-28T04:59:00.000Z",
-      "volume": 7095807.380817
+      "volume": 7555969.394295
     },
     {
       "source": "polymarket",
@@ -170,7 +130,7 @@
       "url": "https://polymarket.com/event/will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
       "probability": 1,
       "closesAt": "2027-01-08T04:59:00.000Z",
-      "volume": 6926134.017652
+      "volume": 6975099.291652
     },
     {
       "source": "polymarket",
@@ -178,9 +138,9 @@
       "title": "Will the U.S. invade Cuba in 2026?",
       "category": "",
       "url": "https://polymarket.com/event/will-the-us-invade-cuba-in-2026",
-      "probability": 6,
+      "probability": 5,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 6058342.663091
+      "volume": 6550801.432575
     },
     {
       "source": "polymarket",
@@ -188,9 +148,9 @@
       "title": "Israel x Iran ceasefire continues through December 31?",
       "category": "",
       "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-through-december-31-415",
-      "probability": 93,
+      "probability": 95,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 6025325.861761
+      "volume": 6176106.723951
     },
     {
       "source": "polymarket",
@@ -198,19 +158,19 @@
       "title": "Will there be no change in Fed interest rates after the January 2027 meeting?",
       "category": "",
       "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
-      "probability": 11,
+      "probability": 10,
       "closesAt": "2027-01-28T04:59:00.000Z",
-      "volume": 5718017.528093
+      "volume": 6068057.878227
     },
     {
       "source": "polymarket",
-      "sourceId": "0x602bf4a63f17aaccf05e62a9884f6abd6f01ca41c4ceb657d34957ed22b00179",
-      "title": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+      "sourceId": "0x757c144993b3cb831e04c42bfcff8c18864c7da4f4688a5939d2f62e031cbc87",
+      "title": "Will 10 Fed rate cuts happen in 2026?",
       "category": "",
-      "url": "https://polymarket.com/event/jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
+      "url": "https://polymarket.com/event/will-10-fed-rate-cuts-happen-in-2026",
       "probability": 1,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 5260014.45136
+      "volume": 5432718.964516
     },
     {
       "source": "polymarket",
@@ -220,17 +180,17 @@
       "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
       "probability": 1,
       "closesAt": "2027-01-28T04:59:00.000Z",
-      "volume": 4695622.935465
+      "volume": 4951766.869787
     },
     {
       "source": "polymarket",
-      "sourceId": "0x0fcfcfc35d71424c0693c717d2e3bc9b8992910835d124d80cd2f01498f1d3dc",
-      "title": "Pete Hegseth out as Secretary of Defense by December 31?",
+      "sourceId": "0xfd0fb47daa40f79ed1bd8a0645d028c4583391b70860e4447f93b3b9fe797865",
+      "title": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
       "category": "",
-      "url": "https://polymarket.com/event/pete-hegseth-out-as-secretary-of-defense-by-december-31",
+      "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
       "probability": 1,
-      "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 4621985.753406
+      "closesAt": "2027-01-28T04:59:00.000Z",
+      "volume": 4433100.016863
     },
     {
       "source": "polymarket",
@@ -240,37 +200,17 @@
       "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
       "probability": 1,
       "closesAt": "2027-01-28T04:59:00.000Z",
-      "volume": 3816867.530293
+      "volume": 4004310.740711
     },
     {
       "source": "polymarket",
-      "sourceId": "0x84c625fdccf5c5246a15e476361e4563033906ee225800e1136c0d737596a72f",
-      "title": "Russia x Ukraine ceasefire by December 31, 2026?",
+      "sourceId": "0x221aaa62fed17db56fbc7983f88110a9c34861c3262154ee3315425378e3ae12",
+      "title": "Will Wuthering Heights be the top grossing movie of 2026?",
       "category": "",
-      "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by-december-31-2026",
+      "url": "https://polymarket.com/event/will-wuthering-heights-be-the-top-grossing-movie-of-2026",
       "probability": 1,
-      "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 3608813.619692
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x575d41dd1659790a3d92bcd3c078d5d6a9f0f5d16c9a828e600cc85d1d08ea37",
-      "title": "Russia military action against an EU country by December 31, 2026?",
-      "category": "",
-      "url": "https://polymarket.com/event/russia-military-action-against-eu-country-by-december-31-2026",
-      "probability": 4,
-      "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 3446772.477315
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0xafefe6fc14ffb9bd92f2ad0578696345ed3484a566d393c16e717ccdc67c68ec",
-      "title": "Will Variational launch a token by December 31, 2026?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-variational-launch-a-token-by-december-31-2026-577-621",
-      "probability": 1,
-      "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 3243724.219609
+      "closesAt": "2027-01-08T04:59:00.000Z",
+      "volume": 2900930.643591
     },
     {
       "source": "polymarket",
@@ -278,19 +218,9 @@
       "title": "Cuban regime falls by December 31, 2026?",
       "category": "",
       "url": "https://polymarket.com/event/cuban-regime-falls-in-2026",
-      "probability": 3,
+      "probability": 1,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 2489941.570529
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x94f240d042917cabd55f0bcbcac7d4d2accd4436773bf91596f76572cac643cb",
-      "title": "Will Google have the best AI model at the end of December 2026?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-google-have-the-best-ai-model-at-the-end-of-december-2026",
-      "probability": 7,
-      "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 1997869.303801
+      "volume": 2588801.642461
     },
     {
       "source": "polymarket",
@@ -298,9 +228,9 @@
       "title": "Will OpenAI have the best AI model at the end of December 2026?",
       "category": "",
       "url": "https://polymarket.com/event/will-openai-have-the-best-ai-model-at-the-end-of-december-2026",
-      "probability": 90,
+      "probability": 91,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 1449991.053029
+      "volume": 1534549.098844
     },
     {
       "source": "polymarket",
@@ -308,9 +238,19 @@
       "title": "Miguel Díaz-Canel out as leader of Cuba by December 31?",
       "category": "",
       "url": "https://polymarket.com/event/miguel-daz-canel-out-as-leader-of-cuba-by-december-31-113-682",
-      "probability": 8,
+      "probability": 5,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 1430976.434536
+      "volume": 1486227.806929
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x0695207408de90e810b4fcf691fecaf894e2dadbfed6454d5ce517d0cb6e185b",
+      "title": "Will 4 Jensen Huang affairs be reported by December 31?",
+      "category": "",
+      "url": "https://polymarket.com/event/will-4-jensen-huang-affairs-be-reported-by-december-31",
+      "probability": 79,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 1003880.832802
     },
     {
       "source": "polymarket",
@@ -318,19 +258,9 @@
       "title": "Will Bitcoin reach $52,500 in December?",
       "category": "",
       "url": "https://polymarket.com/event/will-bitcoin-reach-52pt5k-in-december-2026",
-      "probability": 34,
+      "probability": 20,
       "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 872685.349943
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x01fee1cce52be924730cca9a7f9af535d3000000000000000000000000000000",
-      "title": "Will Bitcoin reach $60,000 in December?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-60k-in-december-2026",
-      "probability": 2,
-      "closesAt": "2027-01-01T05:00:00.000Z",
-      "volume": 776648.732156
+      "volume": 940717.217165
     },
     {
       "source": "polymarket",
@@ -338,9 +268,9 @@
       "title": "US x Iran effective ceasefire continues through December 31, 2026?",
       "category": "",
       "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
-      "probability": 89,
+      "probability": 90,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 684929.090769
+      "volume": 841576.271602
     },
     {
       "source": "polymarket",
@@ -350,7 +280,7 @@
       "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-through-december-28",
       "probability": 98,
       "closesAt": "2026-12-29T04:59:00.000Z",
-      "volume": 616114.704774
+      "volume": 712397.971735
     },
     {
       "source": "polymarket",
@@ -358,29 +288,29 @@
       "title": "Houthis capture Taiz city by December 31?",
       "category": "",
       "url": "https://polymarket.com/event/houthis-capture-taiz-city-by-december-31",
-      "probability": 69,
+      "probability": 24,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 483021.174309
+      "volume": 639663.974002
     },
     {
       "source": "polymarket",
-      "sourceId": "0x01aaf5f68c7d1793e7cdf45ce315851d49000000000000000000000000000000",
-      "title": "Israel x Iran ceasefire continues through January 31, 2027?",
+      "sourceId": "0x6e6851f2698629795fa06869d961c986221a80cedcba10fbaf0ed220607cdada",
+      "title": "China x India military clash by December 31, 2026?",
       "category": "",
-      "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-through-january-31-2027",
-      "probability": 78,
-      "closesAt": "2027-02-01T04:59:00.000Z",
-      "volume": 372144.925618
+      "url": "https://polymarket.com/event/china-x-india-military-clash-by-december-31-2026",
+      "probability": 1,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 296487.123618
     },
     {
       "source": "polymarket",
-      "sourceId": "0x589999f82d52ad2488966376163597d04b8dc230bbdddc9bcfc83fbc39ad34d1",
-      "title": "Cuba leader Miguel Diaz-Canel in US custody by December 31?",
+      "sourceId": "0xd5edc2c3ad21aaa12479c3899205133aaf8f76e4edf75b56a18958a0d79c06b9",
+      "title": "US x Iran effective ceasefire continues through January 8, 2027?",
       "category": "",
-      "url": "https://polymarket.com/event/cuba-leader-miguel-diaz-canel-in-us-custody-by-december-31",
-      "probability": 5,
-      "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 293051.087309
+      "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-continues-through-january-8-2027-20261130",
+      "probability": 77,
+      "closesAt": "2027-01-09T04:59:00.000Z",
+      "volume": 281664.10438
     },
     {
       "source": "polymarket",
@@ -388,129 +318,69 @@
       "title": "Will Export-control chip security become law this year?",
       "category": "",
       "url": "https://polymarket.com/event/will-export-control-chip-security-become-law-this-year",
-      "probability": 12,
+      "probability": 1,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 224738.024126
+      "volume": 273974.624216
     },
     {
       "source": "polymarket",
-      "sourceId": "0xca11df505aed6755468d30e5277e4d8e3a20d53b17b75a400a7c470e0815c06a",
-      "title": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
+      "sourceId": "0xdeb3184fc7d92a35c68d40bfe9358a24cd9ceab5524030d2278acd0048432162",
+      "title": "Will Sheikh Hasina return to Bangladesh by December 31?",
       "category": "",
-      "url": "https://polymarket.com/event/h200-average-rental-price-in-december-2026-above-5pt50",
-      "probability": 11,
+      "url": "https://polymarket.com/event/will-sheikh-hasina-return-to-bangladesh-by-december-31",
+      "probability": 31,
       "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 219763.577553
+      "volume": 232922.26344
     },
     {
       "source": "polymarket",
-      "sourceId": "0xc2a2b9fb879765ecec9e738cb07ce913c379449d6b046e50bce4f9625ddd2e30",
-      "title": "Will AI-chip export licensing become law this year?",
+      "sourceId": "0x6c992cb75dd13f6cda73002eb5cd450ac750efec8a83673a77e6d6becd6fb794",
+      "title": "Will the average Ornn B200 rental price in January 2027 be above $8.00?",
       "category": "",
-      "url": "https://polymarket.com/event/will-ai-chip-export-licensing-become-law-this-year",
-      "probability": 13,
-      "closesAt": "2027-01-01T04:59:00.000Z",
-      "volume": 169333.234404
+      "url": "https://polymarket.com/event/b200-average-rental-price-in-january-2027-above-8pt00",
+      "probability": 40,
+      "closesAt": "2027-02-01T04:59:00.000Z",
+      "volume": 149996.192855
     },
     {
       "source": "polymarket",
-      "sourceId": "0x04e774ed00ac82074b24333bf0a082e310008000000000000000000000803000",
-      "title": "Will \"Avengers: Doomsday\" gross at least $120M on its 2nd weekend?",
+      "sourceId": "0xce92e2efdc13584f681266b443bbfe7671a11c5295234621eda97258207b894b",
+      "title": "Will Frank Ocean release a new song in 2026?",
       "category": "",
-      "url": "https://polymarket.com/event/avengers-doomsday-2nd-weekend-box-office-threshold-48",
-      "probability": 50,
-      "closesAt": "2026-12-27T12:00:00.000Z",
-      "volume": 122699.954797
+      "url": "https://polymarket.com/event/will-frank-ocean-release-a-new-song-in-2026",
+      "probability": 14,
+      "closesAt": "2027-01-02T07:59:00.000Z",
+      "volume": 87504.373518
     },
     {
       "source": "polymarket",
-      "sourceId": "0x01ba3a386ff8d27d07f947ca3a72d56ba9000000000000000000000000000000",
-      "title": "Will Bitcoin dip to $46,000 December 21-27?",
+      "sourceId": "0x02a77ed4a39f74799c7429c734681692ea000a00000000000000000000000100",
+      "title": "Will Elon Musk post 40-64 tweets from December 26 to December 28, 2026?",
       "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-46k-december-21-27-2026",
-      "probability": 4,
-      "closesAt": "2026-12-28T05:00:00.000Z",
-      "volume": 121424.648462
+      "url": "https://polymarket.com/event/elon-musk-of-tweets-december-26-december-28-2026-40-64",
+      "probability": 52,
+      "closesAt": "2026-12-28T17:00:00.000Z",
+      "volume": 70506.264159
     },
     {
       "source": "polymarket",
-      "sourceId": "0x02eec53f2097b0c508a8634cea4f863368000300000000000000000000000200",
-      "title": "Will Arsenal FC win on 2026-12-27?",
+      "sourceId": "0x02e81b805bd2e0074c62cda9b5798c6b63000300000000000000000000000200",
+      "title": "Will FC Barcelona win on 2027-01-02?",
       "category": "soccer",
-      "url": "https://polymarket.com/event/epl-cry-ars-2026-12-27",
-      "probability": 71,
-      "closesAt": "2026-12-27T19:00:00.000Z",
-      "volume": 82132.355794
+      "url": "https://polymarket.com/event/lal-esp-bar-2027-01-02",
+      "probability": 84,
+      "closesAt": "2027-01-02T20:00:00.000Z",
+      "volume": 64469.840044
     },
     {
       "source": "polymarket",
-      "sourceId": "0x012b837315791572e4ddb685bfa3aca33e000000000000000000000000000000",
-      "title": "Will Bitcoin dip to $48,000 December 21-27?",
-      "category": "",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-48k-december-21-27-2026",
-      "probability": 35,
-      "closesAt": "2026-12-28T05:00:00.000Z",
-      "volume": 80994.743569
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x02a766f848b8a8bbd4fccf26bb1e51185b000300000000000000000000000000",
-      "title": "Will Manchester United FC win on 2026-12-27?",
+      "sourceId": "0x02f9cbf38ed77dec0f151d627f670c800d000300000000000000000000000200",
+      "title": "Will CD Nacional win on 2026-12-28?",
       "category": "soccer",
-      "url": "https://polymarket.com/event/epl-mun-not-2026-12-27",
-      "probability": 47,
-      "closesAt": "2026-12-27T16:30:00.000Z",
-      "volume": 75854.11494
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x02eec53f2097b0c508a8634cea4f863368000300000000000000000000000000",
-      "title": "Will Crystal Palace FC win on 2026-12-27?",
-      "category": "soccer",
-      "url": "https://polymarket.com/event/epl-cry-ars-2026-12-27",
-      "probability": 12,
-      "closesAt": "2026-12-27T19:00:00.000Z",
-      "volume": 53428.131716
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x02eaa661e201325f7dd47d3314a43709ab000300000000000000000000000000",
-      "title": "Will Coventry City FC win on 2026-12-27?",
-      "category": "soccer",
-      "url": "https://polymarket.com/event/epl-cov-che-2026-12-27",
-      "probability": 20,
-      "closesAt": "2026-12-27T14:00:00.000Z",
-      "volume": 51755.067301
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x02a766f848b8a8bbd4fccf26bb1e51185b000300000000000000000000000200",
-      "title": "Will Nottingham Forest FC win on 2026-12-27?",
-      "category": "soccer",
-      "url": "https://polymarket.com/event/epl-mun-not-2026-12-27",
-      "probability": 28,
-      "closesAt": "2026-12-27T16:30:00.000Z",
-      "volume": 36210.20022
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x02eec53f2097b0c508a8634cea4f863368000300000000000000000000000100",
-      "title": "Will Crystal Palace FC vs. Arsenal FC end in a draw?",
-      "category": "soccer",
-      "url": "https://polymarket.com/event/epl-cry-ars-2026-12-27",
-      "probability": 20,
-      "closesAt": "2026-12-27T19:00:00.000Z",
-      "volume": 27616.943408
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x02eaa661e201325f7dd47d3314a43709ab000300000000000000000000000200",
-      "title": "Will Chelsea FC win on 2026-12-27?",
-      "category": "soccer",
-      "url": "https://polymarket.com/event/epl-cov-che-2026-12-27",
-      "probability": 59,
-      "closesAt": "2026-12-27T14:00:00.000Z",
-      "volume": 22473.76867
+      "url": "https://polymarket.com/event/por-por-nac-2026-12-28",
+      "probability": 3,
+      "closesAt": "2026-12-28T20:45:00.000Z",
+      "volume": 20435.970063
     },
     {
       "source": "polymarket",
@@ -520,7 +390,17 @@
       "url": "https://polymarket.com/event/epl-hul-lee-2026-12-29",
       "probability": 21,
       "closesAt": "2026-12-29T19:30:00.000Z",
-      "volume": 16115.825439
+      "volume": 19189.340318
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x01a8fd44890bdf3b367ca27fae3dc418a7000000000000000000000000000000",
+      "title": "Will Manchester United be in the Premier League relegation zone on December 31, 2026?",
+      "category": "soccer",
+      "url": "https://polymarket.com/event/will-manchester-united-be-in-the-premier-league-relegation-zone-on-december-31-2026",
+      "probability": 23,
+      "closesAt": "2027-01-01T04:59:00.000Z",
+      "volume": 18283.284041
     },
     {
       "source": "polymarket",
@@ -528,89 +408,79 @@
       "title": "Will Leeds United FC win on 2026-12-29?",
       "category": "soccer",
       "url": "https://polymarket.com/event/epl-hul-lee-2026-12-29",
-      "probability": 53,
+      "probability": 54,
       "closesAt": "2026-12-29T19:30:00.000Z",
-      "volume": 15709.97885
+      "volume": 17348.360681
     },
     {
       "source": "polymarket",
-      "sourceId": "0x02e81b805bd2e0074c62cda9b5798c6b63000300000000000000000000000200",
-      "title": "Will FC Barcelona win on 2027-01-02?",
+      "sourceId": "0x028565e2f8b43a9c7619b9644c986ec225000300000000000000000000000200",
+      "title": "Will Coventry City FC win on 2027-01-02?",
       "category": "soccer",
-      "url": "https://polymarket.com/event/lal-esp-bar-2027-01-02",
-      "probability": 83,
-      "closesAt": "2027-01-02T20:00:00.000Z",
-      "volume": 14004.276546
+      "url": "https://polymarket.com/event/epl-liv-cov-2027-01-02",
+      "probability": 9,
+      "closesAt": "2027-01-02T15:00:00.000Z",
+      "volume": 10217.888113
     },
     {
       "source": "polymarket",
-      "sourceId": "0x0202ee56adf7baf86b8d767f54bc141302000300000000000000000000000200",
-      "title": "Will Arsenal FC win on 2026-12-30?",
+      "sourceId": "0x025330a54ec99357c5789660b6e8d480a7000300000000000000000000000200",
+      "title": "Will Ipswich Town FC win on 2027-01-02?",
       "category": "soccer",
-      "url": "https://polymarket.com/event/epl-ful-ars-2026-12-30",
-      "probability": 66,
+      "url": "https://polymarket.com/event/epl-ars-ips-2027-01-02",
+      "probability": 6,
+      "closesAt": "2027-01-02T15:00:00.000Z",
+      "volume": 10087.571406
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x02b6fb49211dc0420fc2c66dcaf9ed3759000300000000000000000000000200",
+      "title": "Will Manchester City FC win on 2026-12-29?",
+      "category": "soccer",
+      "url": "https://polymarket.com/event/epl-eve-mac-2026-12-29",
+      "probability": 60,
+      "closesAt": "2026-12-29T20:15:00.000Z",
+      "volume": 9361.83521
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x02f9cbf38ed77dec0f151d627f670c800d000300000000000000000000000000",
+      "title": "Will FC Porto win on 2026-12-28?",
+      "category": "soccer",
+      "url": "https://polymarket.com/event/por-por-nac-2026-12-28",
+      "probability": 90,
+      "closesAt": "2026-12-28T20:45:00.000Z",
+      "volume": 9133.174075
+    },
+    {
+      "source": "polymarket",
+      "sourceId": "0x026fb7ea998a34a45515bcf98b22ce5669000300000000000000000000000000",
+      "title": "Will Manchester United FC win on 2026-12-30?",
+      "category": "soccer",
+      "url": "https://polymarket.com/event/epl-mun-sun-2026-12-30",
+      "probability": 62,
       "closesAt": "2026-12-30T19:30:00.000Z",
-      "volume": 11856.17311
+      "volume": 7678.543382
     },
     {
       "source": "polymarket",
-      "sourceId": "0x02cbe565177c2988bff6a63ab9df409474000300000000000000000000000000",
-      "title": "Will RSC Anderlecht win on 2026-12-27?",
+      "sourceId": "0x02e9ae58d7fffc082dae2bc3ce636d605d000300000000000000000000000200",
+      "title": "Will Brentford FC win on 2026-12-30?",
       "category": "soccer",
-      "url": "https://polymarket.com/event/bel1-rsc-stt-2026-12-27",
-      "probability": 52,
-      "closesAt": "2026-12-27T12:30:00.000Z",
-      "volume": 11650.166582
+      "url": "https://polymarket.com/event/epl-cov-bre-2026-12-30",
+      "probability": 54,
+      "closesAt": "2026-12-30T19:30:00.000Z",
+      "volume": 5934.562811
     },
     {
       "source": "polymarket",
-      "sourceId": "0x0277622932e08667dda4ec0f885195f029000300000000000000000000000000",
-      "title": "Will Port Vale FC win on 2026-12-29?",
+      "sourceId": "0x025b3e1caebdea313970436d47647c2dc2000300000000000000000000000200",
+      "title": "Will Brighton & Hove Albion FC win on 2026-12-29?",
       "category": "soccer",
-      "url": "https://polymarket.com/event/el2-pvl-bri-2026-12-29",
-      "probability": 53,
-      "closesAt": "2026-12-29T19:45:00.000Z",
-      "volume": 4441.335888
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x0146e73ca1459233f21e35d2599ea75fb0000000000000000000000000000000",
-      "title": "Manchester United FC vs. Nottingham Forest FC: Both Teams to Score",
-      "category": "soccer",
-      "url": "https://polymarket.com/event/epl-mun-not-2026-12-27-more-markets",
-      "probability": 64,
-      "closesAt": "2026-12-27T16:30:00.000Z",
-      "volume": 3883.484306
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x02a766f848b8a8bbd4fccf26bb1e51185b000300000000000000000000000100",
-      "title": "Will Manchester United FC vs. Nottingham Forest FC end in a draw?",
-      "category": "soccer",
-      "url": "https://polymarket.com/event/epl-mun-not-2026-12-27",
-      "probability": 26,
-      "closesAt": "2026-12-27T16:30:00.000Z",
-      "volume": 3620.359252
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x01039f9add6c9fc7af2a8c42d1b96d93d1000000000000000000000000000000",
-      "title": "Crystal Palace FC vs. Arsenal FC: Both Teams to Score",
-      "category": "soccer",
-      "url": "https://polymarket.com/event/epl-cry-ars-2026-12-27-more-markets",
-      "probability": 52,
-      "closesAt": "2026-12-27T19:00:00.000Z",
-      "volume": 2408.503723
-    },
-    {
-      "source": "polymarket",
-      "sourceId": "0x02eaa661e201325f7dd47d3314a43709ab000300000000000000000000000100",
-      "title": "Will Coventry City FC vs. Chelsea FC end in a draw?",
-      "category": "soccer",
-      "url": "https://polymarket.com/event/epl-cov-che-2026-12-27",
-      "probability": 23,
-      "closesAt": "2026-12-27T14:00:00.000Z",
-      "volume": 2344.587639
+      "url": "https://polymarket.com/event/epl-tot-bri-2026-12-29",
+      "probability": 39,
+      "closesAt": "2026-12-29T19:30:00.000Z",
+      "volume": 3365.038469
     }
   ]
 }
